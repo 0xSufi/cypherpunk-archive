@@ -3,6 +3,10 @@
 # content/ ~35M Wayback site snapshots  -> scripts/content_dl.sh
 cypherpunk-archive/dumps/
 cypherpunk-archive/content/
+# full Cryptography-list archive (122M) -> scripts/get_metzdowd.sh ; curated extracts kept
+cypherpunk-archive/bitcoin-genesis/cryptography-list/
+# anonbib PDF cache (~150M) -> scripts/get_anonbib.sh ; bib indexes kept
+cypherpunk-archive/anonbib/cache/
 
 # transient / junk
 *.tar.gz
