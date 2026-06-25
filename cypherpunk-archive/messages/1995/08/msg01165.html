@@ -1,0 +1,126 @@
+<!-- MHonArc v2.4.3 -->
+<!--X-Subject: brloop not working -->
+<!--X-From-R13: cwzNvbavn.rate.ftv.pbz (Bngevpx [nl) -->
+<!--X-Date: Thu, 24 Aug 95 10:28:42 PDT -->
+<!--X-Message-Id: 199508241726.KAA15369@ionia.engr.sgi.com -->
+<!--X-Content-Type: text/plain -->
+<!--X-Reference: Pine.3.89.9508241932.A6525&#45;0100000@digit.ee -->
+<!--X-Head-End-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>brloop not working</TITLE>
+<LINK REV="made" HREF="mailto:pjm@ionia.engr.sgi.com">
+</HEAD>
+<BODY>
+<!--X-Body-Begin-->
+<!--X-User-Header-->
+<!--X-User-Header-End-->
+<!--X-TopPNI-->
+<HR>
+[<A HREF="msg01216.html">Date Prev</A>][<A HREF="msg01173.html">Date Next</A>][<A HREF="msg01218.html">Thread Prev</A>][<A HREF="msg01175.html">Thread Next</A>][<A HREF="index.html#01165">Date Index</A>][<A HREF="threads.html#01165">Thread Index</A>]
+<!--X-TopPNI-End-->
+<!--X-MsgBody-->
+<!--X-Subject-Header-Begin-->
+<H1>brloop not working</H1>
+<HR>
+<!--X-Subject-Header-End-->
+<!--X-Head-of-Message-->
+<UL>
+<LI><em>To</em>: Jyri Kaljundi &lt;<A HREF="/cdn-cgi/l/email-protection#6f05042f0b0608061b410a0a"><span class="__cf_email__" data-cfemail="a5cfcee5c1ccc2ccd18bc0c0">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Subject</em>: brloop not working</LI>
+<LI><em>From</em>: <A HREF="/cdn-cgi/l/email-protection#2d5d47406d444243444c0348434a5f035e4a44034e4240"><span class="__cf_email__" data-cfemail="4232282f022b2d2c2b236c272c25306c31252b6c212d2f">[email&#160;protected]</span></A> (Patrick May)</LI>
+<LI><em>Date</em>: Thu, 24 Aug 1995 10:26:29 -0700</LI>
+<LI><em>Cc</em>: <A HREF="/cdn-cgi/l/email-protection#9ffce6eff7faedefeaf1f4ecdfebf0fefbb1fcf0f2"><span class="__cf_email__" data-cfemail="b0d3c9c0d8d5c2c0c5dedbc3f0c4dfd1d49ed3dfdd">[email&#160;protected]</span></A></LI>
+<LI><em>In-Reply-To</em>: &lt;<A HREF="msg01221.html"><span class="__cf_email__" data-cfemail="b8e8d1d6dd968b96808196818d88808a8c89818b8a96f98e8d8a8d9588898888888888f8dcd1dfd1cc96dddd">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>References</em>: &lt;<A HREF="msg01221.html"><span class="__cf_email__" data-cfemail="6f3f06010a415c41575641565a5f575d5b5e565c5d412e595a5d5a425f5e5f5f5f5f5f2f0b0608061b410a0a">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Sender</em>: <A HREF="/cdn-cgi/l/email-protection#d9b6aeb7bcabfceb9dbaa0a9b1bcaba9acb7b2aa99adb6b8bdf7bab6b4"><span class="__cf_email__" data-cfemail="a6c9d1c8c3d48bc5dfd6cec3d4d6d3c8cdd5e6d2c9c7c288c5c9cb">[email&#160;protected]</span></A></LI>
+</UL>
+<!--X-Head-of-Message-End-->
+<!--X-Head-Body-Sep-Begin-->
+<HR>
+<!--X-Head-Body-Sep-End-->
+<!--X-Body-of-Message-->
+<PRE>-----BEGIN PGP SIGNED MESSAGE-----
+
+Jyri Kaljundi writes:
+ &gt; I just dont seem to get brloop working. It says:
+ &gt; 
+ &gt; Command failed -- brutessl missing ?
+ &gt; 
+ &gt; what seems to be wrong is that it tries to execute command:
+ &gt; 
+ &gt; brutessl -
+ &gt; 
+ &gt; although brutessl does not have a command line option '-'. Why is the '-'=
+ &gt; =20
+ &gt; there after brutessl ?
+
+     I get something similar:
+
+ionia:/usr/people/pjm/src/ssl&gt; brloop
+
+ +++ Command failed -- brutessl missing ?
+Scalar found where operator expected at (eval 12) line 3, near "*($p"
+        (Missing operator before $p?)
+ +++ FAILED on attempt 1
+usage: brutessl [-q] &lt;filename&gt; &lt;checksum&gt; &lt;start segment&gt; &lt;no of segments&gt;
+       brutessl [-q] -r &lt;filename&gt; [&lt;no of segments&gt;]
+       brutessl [-q] -t [&lt;hours&gt;[:&lt;minutes&gt;]]
+
+     I'll just use the Web keyspace server if I don't get the time to
+hack around with it.
+
+pjm
+
+-----BEGIN PGP SIGNATURE-----
+Version: 2.6.2
+
+iQCVAwUBMDy2P+5Yg08fDKehAQHXvwQAtaV8M5cjrPQKQIRNk0W7u9pcMkacCTL9
+74K0V21JwOlUwNkBpjJZi9RFsq0LCKh0GG2ETf9LsL9aDeNFiWZvSukYGZj4L324
+J2MrcmhWbqwkoYO/Ij9+bGcKqWr9fSEvXFSMQIAGM3FghZv0jyU8T8PlovXU8hjv
+G64TqxKhmuw=
+=To2P
+-----END PGP SIGNATURE-----
+
+</PRE>
+
+<!--X-Body-of-Message-End-->
+<!--X-MsgBody-End-->
+<!--X-Follow-Ups-->
+<HR>
+<!--X-Follow-Ups-End-->
+<!--X-References-->
+<UL><LI><STRONG>References</STRONG>:
+<UL>
+<LI><STRONG><A NAME="01221" HREF="msg01221.html">brloop not working</A></STRONG>
+<UL><LI><EM>From:</EM> Jyri Kaljundi &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f09a9bb09499979984de9595">[email&#160;protected]</a>&gt;</LI></UL></LI>
+</UL></LI></UL>
+<!--X-References-End-->
+<!--X-BotPNI-->
+<UL>
+<LI>Prev by Date:
+<STRONG><A HREF="msg01216.html">Re: brloop not working</A></STRONG>
+</LI>
+<LI>Next by Date:
+<STRONG><A HREF="msg01173.html">Re: Linux brutessl client</A></STRONG>
+</LI>
+<LI>Prev by thread:
+<STRONG><A HREF="msg01218.html">Linux fix was Re: brloop not working</A></STRONG>
+</LI>
+<LI>Next by thread:
+<STRONG><A HREF="msg01175.html">brutessl client</A></STRONG>
+</LI>
+<LI>Index(es):
+<UL>
+<LI><A HREF="index.html#01165"><STRONG>Date</STRONG></A></LI>
+<LI><A HREF="threads.html#01165"><STRONG>Thread</STRONG></A></LI>
+</UL>
+</LI>
+</UL>
+
+<!--X-BotPNI-End-->
+<!--X-User-Footer-->
+<!--X-User-Footer-End-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></BODY>
+</HTML>

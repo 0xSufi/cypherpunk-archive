@@ -1,0 +1,102 @@
+<!-- MHonArc v2.4.3 -->
+<!--X-Subject: Linux fix was Re: brloop not working -->
+<!--X-From-R13: Fubznf Uenag Sqjneqf <grqjneqfNfep.hzq.rqh> -->
+<!--X-Date: Thu, 24 Aug 95 15:53:09 PDT -->
+<!--X-Message-Id: Pine.SUN.3.91.950824183000.22646I&#45;100000@thrash.src.umd.edu -->
+<!--X-Content-Type: text/plain -->
+<!--X-Reference: 199508242146.RAA21529@gsusgi2.Gsu.EDU -->
+<!--X-Head-End-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Linux fix was Re: brloop not working</TITLE>
+<LINK REV="made" HREF="mailto:tedwards@src.umd.edu">
+</HEAD>
+<BODY>
+<!--X-Body-Begin-->
+<!--X-User-Header-->
+<!--X-User-Header-End-->
+<!--X-TopPNI-->
+<HR>
+[<A HREF="msg01235.html">Date Prev</A>][<A HREF="msg01200.html">Date Next</A>][<A HREF="msg01210.html">Thread Prev</A>][<A HREF="msg01165.html">Thread Next</A>][<A HREF="index.html#01218">Date Index</A>][<A HREF="threads.html#01218">Thread Index</A>]
+<!--X-TopPNI-End-->
+<!--X-MsgBody-->
+<!--X-Subject-Header-Begin-->
+<H1>Linux fix was Re: brloop not working</H1>
+<HR>
+<!--X-Subject-Header-End-->
+<!--X-Head-of-Message-->
+<UL>
+<LI><em>To</em>: Tom Gillman &lt;<A HREF="/cdn-cgi/l/email-protection#d0a3a9a3b8a4b790b7a3a5a3b7b9e2fe97a3a5fe959485"><span class="__cf_email__" data-cfemail="e7949e948f9380a780949294808ed5c9a09492c9a2a3b2">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Subject</em>: Linux fix was Re: brloop not working</LI>
+<LI><em>From</em>: Thomas Grant Edwards &lt;<A HREF="/cdn-cgi/l/email-protection#a4d0c1c0d3c5d6c0d7e4d7d6c78ad1c9c08ac1c0d1"><span class="__cf_email__" data-cfemail="92e6f7f6e5f3e0f6e1d2e1e0f1bce7fff6bcf7f6e7">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Date</em>: Thu, 24 Aug 1995 18:52:53 -0400 (EDT)</LI>
+<LI><em>Cc</em>: <A HREF="/cdn-cgi/l/email-protection#13706a637b766163667d786053677c72773d707c7e"><span class="__cf_email__" data-cfemail="9cffe5ecf4f9eeece9f2f7efdce8f3fdf8b2fff3f1">[email&#160;protected]</span></A></LI>
+<LI><em>In-Reply-To</em>: &lt;<A HREF="msg01210.html"><span class="__cf_email__" data-cfemail="ffcec6c6cacfc7cdcbcdcecbc9d1adbebecdcecacdc6bf988c8a8c9896cdd1b88c8ad1babbaa">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Sender</em>: <A HREF="/cdn-cgi/l/email-protection#f09f879e9582d5c2b493898098958280859e9b83b0849f9194de939f9d"><span class="__cf_email__" data-cfemail="157a627b706738766c657d706765607b7e6655617a74713b767a78">[email&#160;protected]</span></A></LI>
+</UL>
+<!--X-Head-of-Message-End-->
+<!--X-Head-Body-Sep-Begin-->
+<HR>
+<!--X-Head-Body-Sep-End-->
+<!--X-Body-of-Message-->
+<PRE>On Thu, 24 Aug 1995, Tom Gillman wrote:
+
+&gt; Use 'nice -20 brutessl -- -' instead. The '--' tells getopts() not to parse
+&gt; anything else as arguments, then the next '-' will be interpreted correctly.
+
+I made the change, and while it still chokes when you call brutessl 
+without keys (a feature, right?), it DOES work when you get a valid keyspace.
+
+So Linux people might want to change the command in brloop if you are 
+getting the same problems I was:
+
+#:10: the actual command to do the work ....
+cmd="${cmd-$brclient -dklLt$type|(read a;nice -20 $brute$type -- - \$a)|(read a;
+
+[Huh, like, I wrote more code ;]
+
+-Thomas
+
+
+</PRE>
+
+<!--X-Body-of-Message-End-->
+<!--X-MsgBody-End-->
+<!--X-Follow-Ups-->
+<HR>
+<!--X-Follow-Ups-End-->
+<!--X-References-->
+<UL><LI><STRONG>References</STRONG>:
+<UL>
+<LI><STRONG><A NAME="01210" HREF="msg01210.html">Re: brloop not working</A></STRONG>
+<UL><LI><EM>From:</EM> Tom Gillman &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e2919b918a9685a285919791858bd0cca59197cca7a6b7">[email&#160;protected]</a>&gt;</LI></UL></LI>
+</UL></LI></UL>
+<!--X-References-End-->
+<!--X-BotPNI-->
+<UL>
+<LI>Prev by Date:
+<STRONG><A HREF="msg01235.html">Re: SSL CHALLENGE: ALERT! probable misallocation of keys?</A></STRONG>
+</LI>
+<LI>Next by Date:
+<STRONG><A HREF="msg01200.html">Re: server congestion</A></STRONG>
+</LI>
+<LI>Prev by thread:
+<STRONG><A HREF="msg01210.html">Re: brloop not working</A></STRONG>
+</LI>
+<LI>Next by thread:
+<STRONG><A HREF="msg01165.html">brloop not working</A></STRONG>
+</LI>
+<LI>Index(es):
+<UL>
+<LI><A HREF="index.html#01218"><STRONG>Date</STRONG></A></LI>
+<LI><A HREF="threads.html#01218"><STRONG>Thread</STRONG></A></LI>
+</UL>
+</LI>
+</UL>
+
+<!--X-BotPNI-End-->
+<!--X-User-Footer-->
+<!--X-User-Footer-End-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></BODY>
+</HTML>

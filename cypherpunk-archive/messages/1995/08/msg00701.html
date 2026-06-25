@@ -1,0 +1,122 @@
+<!-- MHonArc v2.4.3 -->
+<!--X-Subject: Re: Purple Boxes -->
+<!--X-From-R13: "Rnir Szrel" <qvrNcvt.qvr.pbz> -->
+<!--X-Date: Wed, 16 Aug 95 13:45:28 PDT -->
+<!--X-Message-Id: 9508162044.AA03254@pig.die.com -->
+<!--X-Content-Type: text/plain -->
+<!--X-Reference: 199508161935.MAA23741@comsec.com -->
+<!--X-Head-End-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Re: Purple Boxes</TITLE>
+<LINK REV="made" HREF="mailto:die@pig.die.com">
+</HEAD>
+<BODY>
+<!--X-Body-Begin-->
+<!--X-User-Header-->
+<!--X-User-Header-End-->
+<!--X-TopPNI-->
+<HR>
+[<A HREF="msg00700.html">Date Prev</A>][<A HREF="msg00696.html">Date Next</A>][<A HREF="msg00688.html">Thread Prev</A>][<A HREF="msg00663.html">Thread Next</A>][<A HREF="index.html#00701">Date Index</A>][<A HREF="threads.html#00701">Thread Index</A>]
+<!--X-TopPNI-End-->
+<!--X-MsgBody-->
+<!--X-Subject-Header-Begin-->
+<H1>Re: Purple Boxes</H1>
+<HR>
+<!--X-Subject-Header-End-->
+<!--X-Head-of-Message-->
+<UL>
+<LI><em>To</em>: <A HREF="/cdn-cgi/l/email-protection#2e4b4c6e4d41435d4b4d004d4143"><span class="__cf_email__" data-cfemail="d0b5b290b3bfbda3b5b3feb3bfbd">[email&#160;protected]</span></A> (Eric Blossom)</LI>
+<LI><em>Subject</em>: Re: Purple Boxes</LI>
+<LI><em>From</em>: "Dave Emery" &lt;<A HREF="/cdn-cgi/l/email-protection#52363b3712223b357c363b377c313d3f"><span class="__cf_email__" data-cfemail="53373a3613233a347d373a367d303c3e">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Date</em>: Wed, 16 Aug 1995 16:44:36 -0400 (EDT)</LI>
+<LI><em>Cc</em>: <A HREF="/cdn-cgi/l/email-protection#d5b6aca5bdb0a7a5a0bbbea695a1bab4b1fbb6bab8"><span class="__cf_email__" data-cfemail="f6958f869e93848683989d85b682999792d895999b">[email&#160;protected]</span></A></LI>
+<LI><em>In-Reply-To</em>: &lt;<A HREF="msg00688.html"><span class="__cf_email__" data-cfemail="6a5b53535f5a525b5c5b53595f44272b2b58595d5e5b2a090507190f0944090507">[email&#160;protected]</span></A>&gt; from "Eric Blossom" at Aug 16, 95 12:35:59 pm</LI>
+<LI><em>Reply-To</em>: <A HREF="/cdn-cgi/l/email-protection#baded3dffaded3df94d9d5d7"><span class="__cf_email__" data-cfemail="13777a7653777a763d707c7e">[email&#160;protected]</span></A></LI>
+<LI><em>Sender</em>: <A HREF="/cdn-cgi/l/email-protection#5d322a33382f786f193e242d35382f2d2833362e1d29323c39733e3230"><span class="__cf_email__" data-cfemail="5e3129303b2c733d272e363b2c2e2b30352d1e2a313f3a703d3133">[email&#160;protected]</span></A></LI>
+</UL>
+<!--X-Head-of-Message-End-->
+<!--X-Head-Body-Sep-Begin-->
+<HR>
+<!--X-Head-Body-Sep-End-->
+<!--X-Body-of-Message-->
+<PRE>
+
+&gt; 
+&gt; I've looked at the AT&amp;T simultaneous voice and data stuff (VoiceSpan),
+&gt; and from what I can determine from reading between the lines, the
+&gt; voice stuff is not really digitized (a la PCM), rather it is just
+&gt; pushed around somewhere else in the spectrum.  The data is apparently
+&gt; modulated using a variant on QAM, and the data rate varies dynamically
+&gt; depending on whether or not you are saying anything.
+&gt; 
+&gt; As I recall the block diagram is ...
+
+	We had a discussion about this on this list a while back.  I've
+been following the matter elsewhere and it is certainly true that some
+of the proprietary stuff and the proposed standard are fully digital
+packet interleaved digital CLEP coded voice.
+
+	It would be possible to use the echo cancelling technology of
+modern modems (which subtract out the transmit signal to leave the receive)
+to subtract out both the transmit and receive digital signals (QAM
+by the way for v.32 and v.34) and leave just the residual noise which
+could be voice at a very low level.  Whether one could get an adaquate 
+bit error rate (even with the trellis coding) from the far end data signal
+given the worst case line loss if the signal was mixed with low level
+voice I do not know.
+
+	In any case if the analog voice under QAM data trick was
+actually used, one could have a reasonable security analog masking type
+scrambler for free by sending random digital data down the line in both
+directions (such as data derived from Johnson noise or radioactive
+decay).  There would be no easy way for a third party to filter out the
+digital data (unless of course the interloper had a four wire tap on the
+line with good enough directionality to demodulate the data in both
+directions with a reasonable BER). 
+
+							Dave Emery
+							<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="04606d6144606d612a676b69">[email&#160;protected]</a>
+
+</PRE>
+
+<!--X-Body-of-Message-End-->
+<!--X-MsgBody-End-->
+<!--X-Follow-Ups-->
+<HR>
+<!--X-Follow-Ups-End-->
+<!--X-References-->
+<UL><LI><STRONG>References</STRONG>:
+<UL>
+<LI><STRONG><A NAME="00688" HREF="msg00688.html">Purple Boxes</A></STRONG>
+<UL><LI><EM>From:</EM> Eric Blossom &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="41242301222e2c3224226f222e2c">[email&#160;protected]</a>&gt;</LI></UL></LI>
+</UL></LI></UL>
+<!--X-References-End-->
+<!--X-BotPNI-->
+<UL>
+<LI>Prev by Date:
+<STRONG><A HREF="msg00700.html">Re: SSL challenge -- broken !</A></STRONG>
+</LI>
+<LI>Next by Date:
+<STRONG><A HREF="msg00696.html">Question:  DSA status and export requirements?</A></STRONG>
+</LI>
+<LI>Prev by thread:
+<STRONG><A HREF="msg00688.html">Purple Boxes</A></STRONG>
+</LI>
+<LI>Next by thread:
+<STRONG><A HREF="msg00663.html">Re: Purple Boxes</A></STRONG>
+</LI>
+<LI>Index(es):
+<UL>
+<LI><A HREF="index.html#00701"><STRONG>Date</STRONG></A></LI>
+<LI><A HREF="threads.html#00701"><STRONG>Thread</STRONG></A></LI>
+</UL>
+</LI>
+</UL>
+
+<!--X-BotPNI-End-->
+<!--X-User-Footer-->
+<!--X-User-Footer-End-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></BODY>
+</HTML>

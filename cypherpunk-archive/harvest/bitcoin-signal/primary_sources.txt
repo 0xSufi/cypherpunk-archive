@@ -1,0 +1,21 @@
+# Bitcoin-precursor primary sources in the cypherpunks archive
+
+## hashcash (Adam Back) — proof of work [Bitcoin whitepaper ref]
+411251:Subject: [ANNOUNCE] hash cash postage implementation
+411552:Subject: Re: [ANNOUNCE] hash cash postage implementation
+413636:Subject: Re: [ANNOUNCE] hash cash postage implementation
+
+## b-money (Wei Dai) — decentralized currency [Bitcoin whitepaper ref #1]
+713006:Subject: PipeNet 1.1 and b-money
+713081:Subject: PipeNet 1.1 and b-money
+713096:>Subject: PipeNet 1.1 and b-money
+736569:Subject: Wei Dei's "b-money" protocol
+737262:Subject: Re: Wei Dei's "b-money" protocol
+
+## RPOW / reusable tokens / Finney digital-cash threads
+dumps/cyp-1993.txt:8572:Subject: Poor Man's Cash.
+dumps/cyp-1993.txt:8650:Subject: Crypto trading cards.
+dumps/cyp-1993.txt:8769:Subject: Poor Man's Cash -> Poor Man's Wallet
+dumps/cyp-1993.txt:8778:Subject: Poor Man's Cash -> Poor Man's Wallet
+dumps/cyp-1994.txt:520067:Subject: Escrow Officer Trading Cards <fwd>
+dumps/cyp-1994.txt:520089:Subject: Escrow Officer Trading Cards

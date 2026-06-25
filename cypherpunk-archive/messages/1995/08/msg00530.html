@@ -1,0 +1,109 @@
+<!-- MHonArc v2.4.3 -->
+<!--X-Subject: Re:  More "S&#45;1" foolishness -->
+<!--X-From-R13: Qney Syyvfba <pzrNFWE.QA[> -->
+<!--X-Date: Fri, 11 Aug 95 14:24:45 PDT -->
+<!--X-Message-Id: 9508112119.AA13790@tis.com -->
+<!--X-Content-Type: text/plain -->
+<!--X-Reference: 199508111809.LAA02095@comsec.com -->
+<!--X-Head-End-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Re:  More "S-1" foolishness</TITLE>
+<LINK REV="made" HREF="mailto:cme@TIS.COM">
+</HEAD>
+<BODY>
+<!--X-Body-Begin-->
+<!--X-User-Header-->
+<!--X-User-Header-End-->
+<!--X-TopPNI-->
+<HR>
+[<A HREF="msg00527.html">Date Prev</A>][<A HREF="msg00531.html">Date Next</A>][<A HREF="msg00491.html">Thread Prev</A>][<A HREF="msg00532.html">Thread Next</A>][<A HREF="index.html#00530">Date Index</A>][<A HREF="threads.html#00530">Thread Index</A>]
+<!--X-TopPNI-End-->
+<!--X-MsgBody-->
+<!--X-Subject-Header-Begin-->
+<H1>Re:  More "S-1" foolishness</H1>
+<HR>
+<!--X-Subject-Header-End-->
+<!--X-Head-of-Message-->
+<UL>
+<LI><em>To</em>: <A HREF="/cdn-cgi/l/email-protection#0d656b64636368744d7e65686161237d627f796c61236e6260"><span class="__cf_email__" data-cfemail="a2cac4cbccccc7dbe2d1cac7cece8cd2cdd0d6c3ce8cc1cdcf">[email&#160;protected]</span></A></LI>
+<LI><em>Subject</em>: Re:  More "S-1" foolishness</LI>
+<LI><em>From</em>: Carl Ellison &lt;<A HREF="/cdn-cgi/l/email-protection#84e7e9e1c4d0cdd7aac7cbc9"><span class="__cf_email__" data-cfemail="03606e6643574a502d404c4e">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Date</em>: Fri, 11 Aug 95 17:19:53 EDT</LI>
+<LI><em>Cc</em>: <A HREF="/cdn-cgi/l/email-protection#34574d445c514644415a5f4774405b55501a575b59"><span class="__cf_email__" data-cfemail="bad9c3cad2dfc8cacfd4d1c9faced5dbde94d9d5d7">[email&#160;protected]</span></A></LI>
+<LI><em>In-Reply-To</em>: Hal's message of Thu, 10 Aug 1995 20:53:58 -0700 &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="82b3bbbbb7b2bab3b3b3bab2bbaccec3c3b2b0b2bbb7c2e1edeff1e7e1ace1edef">[email&#160;protected]</a>&gt;</LI>
+<LI><em>Sender</em>: <A HREF="/cdn-cgi/l/email-protection#3e5149505b4c1b0c7a5d474e565b4c4e4b50554d7e4a515f5a105d5153"><span class="__cf_email__" data-cfemail="c9a6bea7acbbe4aab0b9a1acbbb9bca7a2ba89bda6a8ade7aaa6a4">[email&#160;protected]</span></A></LI>
+</UL>
+<!--X-Head-of-Message-End-->
+<!--X-Head-Body-Sep-Begin-->
+<HR>
+<!--X-Head-Body-Sep-End-->
+<!--X-Body-of-Message-->
+<PRE>&gt;Date: Thu, 10 Aug 1995 20:53:58 -0700
+&gt;From: Hal &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="640c020d0a0a011d24170c0108084a140b161005084a070b09">[email&#160;protected]</a>&gt;
+&gt;
+&gt;The other thing I noticed that really makes me question this is that G1
+&gt;only uses 4 of its 8 input bits.  As I wrote, it is equivalent to
+&gt;parity(i&amp;0x17).  A bit is a terrible thing to waste, and it is hard to
+&gt;imagine why it would do this intentionally.  G1 may not be that important
+&gt;an element of the cipher but why throw away four bits?
+
+Not that I say this is real, but...
+
+I can maybe understand throwing out 4 of the bits if G0 picks them up.  G1
+is never used alone.
+
+However, has anyone already noted that
+
+	fullkey[INTEGRITY][i][j] = 0x08 ;
+
+for all i and j?
+
+For that matter, fullkey will be a constant for any key with all the bytes
+the same.  This might constitute a class of weak keys.
+
+
+ - Carl
+
+</PRE>
+
+<!--X-Body-of-Message-End-->
+<!--X-MsgBody-End-->
+<!--X-Follow-Ups-->
+<HR>
+<UL><LI><STRONG>Follow-Ups</STRONG>:
+<UL>
+<LI><STRONG><A NAME="00532" HREF="msg00532.html">Re: More "S-1" foolishness</A></STRONG>
+<UL><LI><EM>From:</EM> Matt Blaze &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ea878b88aa8998939a9e85c4898587">[email&#160;protected]</a>&gt;</LI></UL></LI>
+</UL></LI></UL>
+<!--X-Follow-Ups-End-->
+<!--X-References-->
+<!--X-References-End-->
+<!--X-BotPNI-->
+<UL>
+<LI>Prev by Date:
+<STRONG><A HREF="msg00527.html">Re: PRZ encrypted voice software release imminent</A></STRONG>
+</LI>
+<LI>Next by Date:
+<STRONG><A HREF="msg00531.html">Still more "S-1" foolishness</A></STRONG>
+</LI>
+<LI>Prev by thread:
+<STRONG><A HREF="msg00491.html">Re: More "S-1" foolishness</A></STRONG>
+</LI>
+<LI>Next by thread:
+<STRONG><A HREF="msg00532.html">Re: More "S-1" foolishness</A></STRONG>
+</LI>
+<LI>Index(es):
+<UL>
+<LI><A HREF="index.html#00530"><STRONG>Date</STRONG></A></LI>
+<LI><A HREF="threads.html#00530"><STRONG>Thread</STRONG></A></LI>
+</UL>
+</LI>
+</UL>
+
+<!--X-BotPNI-End-->
+<!--X-User-Footer-->
+<!--X-User-Footer-End-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></BODY>
+</HTML>

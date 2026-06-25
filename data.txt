@@ -1,0 +1,116 @@
+● Great seed — cypherpunks.venona.com is arguably the spine of this whole thing. It's Len Sassaman's mirror of the full Cypherpunks mailing list
+  (~1992–1999), and because list traffic is dense with .sig URLs, remailer addresses, and cross-references, it's also the best expansion engine you
+  have (more on that at the end). Let me give you a strong curated seed list, then a concrete method to grow it to "big enough."
+
+  A caveat up front: many of these URLs are historical — some still resolve, many are alive only in the Wayback Machine. Treat the list as targets
+  to resolve via CDX, not as live links. I've flagged the ones I'm fairly sure are still up.
+
+  A. The spine — list archives & nodes
+
+  ┌────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┐
+  │                          Resource                          │                                     Notes                                     │
+  ├────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┤
+  │ cypherpunks.venona.com                                     │ Your find. Sassaman's full list archive, by date.                             │
+  ├────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┤
+  │ toad.com                                                   │ John Gilmore's machine — the original list home (1992). toad.com/gnu/         │
+  ├────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┤
+  │ Distributed CDR nodes (1997+)                              │ ssz.com (Jim Choate, Austin), algebra.com, cyberpass.net (Infonex), lne.com,  │
+  │                                                            │ al-qaeda.net — when the list went multi-node                                  │
+  ├────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┤
+  │ lists.cpunks.org / cpunks.org                              │ Modern revival + archive mirror (still up)                                    │
+  ├────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┤
+  │ mail-archive.com, gmane mirrors                            │ Secondary list mirrors                                                        │
+  ├────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┤
+  │ Cryptography list metzdowd.com                             │ Perry Metzger's list — where the Bitcoin paper was posted; lineage from       │
+  │                                                            │ cypherpunks                                                                   │
+  ├────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┤
+  │ Coderpunks, dbs (Hettinga's digital bearer settlement),    │ Adjacent splinter lists                                                       │
+  │ Politech (Declan McCullagh)                                │                                                                               │
+  └────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┘
+
+  B. Foundational documents
+
+  - A Cypherpunk's Manifesto — Eric Hughes (1993)
+  - The Crypto Anarchist Manifesto — Tim May (1988/92)
+  - The Cyphernomicon — Tim May (1994) — itself a giant annotated bibliography to mine
+  - A Declaration of the Independence of Cyberspace — John Perry Barlow (1996)
+  - Steven Levy, Crypto Rebels (Wired, 1993) → book Crypto
+
+  C. Key people — home pages & writings
+
+  ┌────────────────────────┬─────────────────────────────────────────────────────────────────────┐
+  │         Person         │                           Site / artifact                           │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Hal Finney             │ finney.org — PGP, RPOW, reusable proof-of-work                      │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Adam Back              │ cypherspace.org/adam/, hashcash.org                                 │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Wei Dai                │ weidai.com — b-money, Crypto++                                      │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Nick Szabo             │ szabo.best.vwh.net — smart contracts, bit gold (later Unenumerated) │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Len Sassaman           │ Mixmaster/Mixminion — your whitepaper author                        │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Lance Cottrell         │ Mixmaster author, anonymizer.com                                    │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ John Gilmore           │ toad.com/gnu/, EFF                                                  │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Tim May                │ Cyphernomicon, list posts                                           │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Phil Zimmermann        │ philzimmermann.com — PGP                                            │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Matt Blaze             │ crypto.com — Clipper break                                          │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Bruce Schneier         │ schneier.com, counterpane.com                                       │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Peter Gutmann          │ cs.auckland.ac.nz/~pgut001/ — cryptlib                              │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Daniel J. Bernstein    │ cr.yp.to — Bernstein v. US export case, qmail/djbdns                │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Sameer Parekh          │ Community ConneXion / C2Net / Stronghold                            │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Robert Hettinga        │ e$, digital bearer settlement                                       │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Jim Bell               │ Assassination Politics essay (notorious, list-historical)           │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Jude Milhon (St. Jude) │ coined "cypherpunk"                                                 │
+  ├────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ Julian Assange         │ cypherpunk → Cryptome/WikiLeaks lineage                             │
+  └────────────────────────┴─────────────────────────────────────────────────────────────────────┘
+
+  D. Remailers & anonymity infrastructure
+
+  - Penet — anon.penet.fi (Johan Helsingius), the Type-0 pseudonymous remailer
+  - Cypherpunk Type-I, Mixmaster Type-II (Cottrell→Sassaman/Möller), Mixminion Type-III (Sassaman, Dingledine, Mathewson)
+  - Raph Levien's remailer list — cs.berkeley.edu/~raph/remailer-list.html + premail
+  - Nym servers — nym.alias.net, weasel/redneck nymserver
+  - Remailer clients — Private Idaho (Joel McNamara), Jack B. Nymble
+
+  E. Crypto software/tools sites
+
+  - PGP — MIT distribution + International PGP pgpi.org (Ståle Schumacher), the "scanning the source book" ITAR workaround
+  - SSLeay (Eric Young) → OpenSSL; Cryptix (Java); Crypto++ (Wei Dai)
+  - DigiCash / ecash (David Chaum), Magic Money
+
+  F. Orgs, zines, cases
+
+  - eff.org (1990), epic.org, cryptome.org (John Young, 1996 — still up)
+  - 2600.com, phrack.org (still up), Mondo 2000
+  - Clipper Chip / Skipjack debate materials; Bernstein, Junger export cases
+
+  G. Usenet (different acquisition path — Google Groups / UTZOO / archive.org dumps)
+
+  sci.crypt, alt.security.pgp, talk.politics.crypto, alt.cypherpunks, comp.org.eff.talk
+
+  ---
+  How to grow this to "big enough" — mine, don't brainstorm
+
+  Hand-curation tops out around ~100 entries. To get to thousands, mine the corpus you already have, the same way you found Sassaman's:
+
+  1. Extract every URL and email domain from cypherpunks.venona.com (every .sig, every quoted link, every remailer address). The list ran for years
+  — this alone yields hundreds of unique hosts.
+  2. Mine the bibliographies of the dense documents: the Cyphernomicon, the Sassaman/Mixmaster/Mixminion papers' references, PGP docs.
+  3. Dedup → candidate host list.
+  4. CDX-verify each host against the Wayback Machine (...cdx?url=HOST*&showNumPages=true) to see what's actually recoverable and how many captures
+  exist — that tells you the true acquisition size and feeds straight into the chunk-store pipeline from before.
+  5. One hop out: for surviving sites, extract their outbound links and repeat — a bounded crawl of the cypherpunk web's neighborhood.

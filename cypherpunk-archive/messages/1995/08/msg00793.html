@@ -1,0 +1,168 @@
+<!-- MHonArc v2.4.3 -->
+<!--X-Subject: Re:  Breaking DES anyone? (was: Breaking RC4&#45;40 for less) -->
+<!--X-From-R13: nonNqpf.rkrgre.np.hx -->
+<!--X-Date: Thu, 17 Aug 95 13:00:33 PDT -->
+<!--X-Message-Id: 9403.9508171959@exe.dcs.exeter.ac.uk -->
+<!--X-Content-Type: text/plain -->
+<!--X-Head-End-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Re:  Breaking DES anyone? (was: Breaking RC4-40 for less)</TITLE>
+<LINK REV="made" HREF="mailto:aba@dcs.exeter.ac.uk">
+</HEAD>
+<BODY>
+<!--X-Body-Begin-->
+<!--X-User-Header-->
+<!--X-User-Header-End-->
+<!--X-TopPNI-->
+<HR>
+[<A HREF="msg00761.html">Date Prev</A>][<A HREF="msg00795.html">Date Next</A>][<A HREF="msg00744.html">Thread Prev</A>][<A HREF="msg00736.html">Thread Next</A>][<A HREF="index.html#00793">Date Index</A>][<A HREF="threads.html#00793">Thread Index</A>]
+<!--X-TopPNI-End-->
+<!--X-MsgBody-->
+<!--X-Subject-Header-Begin-->
+<H1>Re:  Breaking DES anyone? (was: Breaking RC4-40 for less)</H1>
+<HR>
+<!--X-Subject-Header-End-->
+<!--X-Head-of-Message-->
+<UL>
+<LI><em>To</em>: <A HREF="/cdn-cgi/l/email-protection#5b333d3235353e221b28333e3737752b34292f3a3775383436"><span class="__cf_email__" data-cfemail="137b757a7d7d766a53607b767f7f3d637c6167727f3d707c7e">[email&#160;protected]</span></A> (Hal)</LI>
+<LI><em>Subject</em>: Re:  Breaking DES anyone? (was: Breaking RC4-40 for less)</LI>
+<LI><em>From</em>: <A HREF="/cdn-cgi/l/email-protection#c7a6a5a687a3a4b4e9a2bfa2b3a2b5e9a6a4e9b2ac"><span class="__cf_email__" data-cfemail="81e0e3e0c1e5e2f2afe4f9e4f5e4f3afe0e2aff4ea">[email&#160;protected]</span></A></LI>
+<LI><em>Date</em>: Thu, 17 Aug 95 20:59:47 +0100</LI>
+<LI><em>Cc</em>: <A HREF="/cdn-cgi/l/email-protection#a6c5dfd6cec3d4d6d3c8cdd5e6d2c9c7c288c5c9cb"><span class="__cf_email__" data-cfemail="86e5fff6eee3f4f6f3e8edf5c6f2e9e7e2a8e5e9eb">[email&#160;protected]</span></A>, <A HREF="/cdn-cgi/l/email-protection#72131013321611015c170a170617005c13115c0719"><span class="__cf_email__" data-cfemail="9afbf8fbdafef9e9b4ffe2ffeeffe8b4fbf9b4eff1">[email&#160;protected]</span></A></LI>
+<LI><em>In-Reply-To</em>: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="91f9f7f8fffff4e8d1e2f9f4fdfdbfe1fee3e5f0fdbff2fefc">[email&#160;protected]</a>'s message of 17 Aug 1995 15:30:18 -0400</LI>
+<LI><em>Sender</em>: <A HREF="/cdn-cgi/l/email-protection#8ae5fde4eff8afb8cee9f3fae2eff8faffe4e1f9cafee5ebeea4e9e5e7"><span class="__cf_email__" data-cfemail="bdd2cad3d8cf90dec4cdd5d8cfcdc8d3d6cefdc9d2dcd993ded2d0">[email&#160;protected]</span></A></LI>
+</UL>
+<!--X-Head-of-Message-End-->
+<!--X-Head-Body-Sep-Begin-->
+<HR>
+<!--X-Head-Body-Sep-End-->
+<!--X-Body-of-Message-->
+<PRE>
+Hal Finney &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d6beb0bfb8b8b3af96a5beb3babaf8a6b9a4a2b7baf8b5b9bb">[email&#160;protected]</a>&gt; writes on cpunks:
+&gt; &gt; Another approach is to do lots of keys simultaneously - so you set up
+&gt; &gt; this distributed effort which is continually re-sweeping the 40 bit
+&gt; &gt; keyspace, say every couple of days or whatever.  You can sweep for
+&gt; &gt; more than one key at once at very low incremental cost, an extra key
+&gt; &gt; costs close to nothing.  So say you are searching for 1000 keys at
+&gt; &gt; once [...] on average a key will fall out every 3 minutes.
+&gt; 
+&gt; I don't see how you can sweep for more than one key at once at low cost.
+&gt; Because of the salt, every possible SSL encrypted message has to be swept
+&gt; independently.  You can't sweep for two messages' keys at once because the
+&gt; input to the MD5 is different even for the same 40-bit key.
+
+Agreed.  I was not being clear and mixing various things in one post.
+
+I was talking about 3 different systems:
+
+1) export SSL 88 + 40
+2) pure RC4-40  (hypothetical - possible microsoft / other apps)
+4) DES (56 bits, can it be done)
+
+In the part you quote I was talking about pure RC4 40, I'm not sure
+which applications fall into this category, but it is one thing we
+have yet to determine.  Perhaps Microsoft Access falls in to this
+category?  Other microsoft applications / other vendor applications?
+someone needs to do the microsoft equivalent of a FOIA to extract this
+info.  Anyone have any Microsoft software with encryption that they
+could quiz Microsoft tech support about?
+
+For export SSL it does not work for the reason you describe, the 88
+bit salt effect.
+
+For DES I think it does work (attacking many keys at once), but then
+my understanding of DES is limited, but as a block cipher, presumably
+you can just brute keys in a straight forward manner?  If so you can
+try multiple keys at once, unless there is some salt effect involved
+with typical CBC 56 bit DES operation too?  Depending on the relative
+costs of the parts of the block cipher, 
+
+a) key-setup
+b) block / stream decrypt
+
+pure RC4 is designed so that a) is vastly more expensive than b).
+
+How does this pan out for DES?  DES (and RC4) are designed for fast
+encrypt / decrypt, but is there an appreciable key setup phase?
+
+I have these figures courtesy of Andy Brown:
+
+&gt; Using Eric Young's very fast libdes code, and using the supplied speed 
+&gt; test program I get the following output on a Sparc 20 (1 processor):
+&gt; 
+&gt;   Doing set_key for 10 seconds
+&gt;   582771 set_key's in 9.83 seconds
+&gt;   Doing des_ecb_encrypt's for 10 seconds
+&gt;   989184 des_ecb_encrypt's in 9.85 second
+&gt;   Doing des_cbc_encrypt on 8192 byte blocks for 10 seconds
+&gt;   982 des_cbc_encrypt's of 8192 byte blocks in 9.92 second
+&gt;   Doing crypt for 10 seconds
+&gt;   37101 crypts in 9.89 second
+&gt;   set_key       per sec =     59284.94 ( 16.9uS)
+&gt;   DES ecb bytes per sec =    803398.17 ( 10.0uS)
+&gt;   DES cbc bytes per sec =    810941.94 (  9.9uS)
+&gt;   crypt         per sec =      3751.37 (266.6uS)
+
+So what is a brute DES program on multiple keys with CBC mode (is this
+the most common mode?) going to look like in terms of calls to these
+various calls?
+
+The set_key looks slow compared to the DES cbc bytes per sec, even if
+you have to cycle a couple of blocks to get to your known plaintext
+location.  Am I on the right tracks?  It seems to me that you gain
+considerably by doing multiple keys even with CBC and random IV due to
+relatively fast block decrypt as compared to key setup.
+
+&gt; If digital cash in micro amounts became practical, people could be paid
+&gt; to let the "idle cycles" on their computers be used for this kind of
+&gt; highly parallel application.  (Some people have speculated that graphics
+&gt; rendering would be another suitable choice.)  It would be interesting to
+&gt; see what the market price of cycles became in such an environment.  That
+&gt; would give a better benchmark for the cost to break keys.
+
+I think this would be an interesting way to determine the market value
+of idle cycles, and likely lead to cheaper figures for breaking things
+than are touted (by newspapers, and people to whose advantage it is to
+estimate generously the cost).
+
+Adam
+
+
+</PRE>
+
+<!--X-Body-of-Message-End-->
+<!--X-MsgBody-End-->
+<!--X-Follow-Ups-->
+<HR>
+<!--X-Follow-Ups-End-->
+<!--X-References-->
+<!--X-References-End-->
+<!--X-BotPNI-->
+<UL>
+<LI>Prev by Date:
+<STRONG><A HREF="msg00761.html">Silly technical question from a non-technical person</A></STRONG>
+</LI>
+<LI>Next by Date:
+<STRONG><A HREF="msg00795.html">Silly technical question from a non-technical person</A></STRONG>
+</LI>
+<LI>Prev by thread:
+<STRONG><A HREF="msg00744.html">Re:  Breaking DES anyone? (was: Breaking RC4-40 for less)</A></STRONG>
+</LI>
+<LI>Next by thread:
+<STRONG><A HREF="msg00736.html">Cost to Crack Keys</A></STRONG>
+</LI>
+<LI>Index(es):
+<UL>
+<LI><A HREF="index.html#00793"><STRONG>Date</STRONG></A></LI>
+<LI><A HREF="threads.html#00793"><STRONG>Thread</STRONG></A></LI>
+</UL>
+</LI>
+</UL>
+
+<!--X-BotPNI-End-->
+<!--X-User-Footer-->
+<!--X-User-Footer-End-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></BODY>
+</HTML>

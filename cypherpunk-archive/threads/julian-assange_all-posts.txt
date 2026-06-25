@@ -1,0 +1,803 @@
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: Julian Assange <proff@iq.org>
+Date: Thu, 1 Jan 1998 19:08:37 +0800
+To: cypherpunks@toad.com
+Subject: Jim Bell... lives... on... in... Hollywood!
+Message-ID: <wxbtxwbh5n.fsf@polysynaptic.iq.org>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+
+
+Anyone noticed this before?
+
+------- Start of forwarded message -------
+Date: 1 Jan 1998 09:54:51 -0000
+Message-ID: <19980101095451.25998.qmail@suburbia.net>
+From: proff@suburbia.net
+To: proff@suburbia.net
+Subject:home.html
+
+
+   
+                           Scoop the Grim Reaper!
+                                      
+                               Who will live?
+                                      
+                               Who will die?
+                                      
+        And who will win the grand prize in Dewey's Death Pool -- an
+   all-expense paid, two-day Hollywood Death Tour for two. Or one of four
+          quarterly prizes -- a fabulous celebrity death library.
+                                      
+     It's fun, it's easy -- and all you have to do to win is correctly
+     forecast more celebrity deaths for the calendar year 1998 than any
+                               other entrant.
+                                      
+    Here's how it works: Between now and December 31, 1997, fill out an
+   entry form, listing your picks in descending likelihood of death. For
+     instance, if you believe Celebrity X is a cinch to die within the
+   year, list him or her in the No. 1 slot, followed by your second most
+     likely choice in the No. 2 slot, etc. For tie-breaking reasons, a
+   correct pick in the top slot is worth 10 points, a correct pick in the
+    second is worth 9 points, and so forth. (Please list an alternative
+      name in the event that one of your choices dies before the game
+   begins. The alternative will be substituted in the empty slot and you
+              will not receive credit for the original name.)
+                                      
+     At the end of the year, the contestant with the most correct picks
+   wins. If there's a tie, the winner will be the person with the highest
+     point total. In the event of a point-tie, the contestant with the
+          youngest decedent will win. Judges' decisions are final.
+                                      
+     In addition, quarterly prizes (an assortment of guide books, maps,
+   videos and other celebrity death memoribilia) will be awarded for the
+   most correct picks within the four three-month intervals ending 11:59
+    EST on March 31, June 30, September 30 and December 31, 1998. In the
+   event of ties, tie-breaker rules described above apply. Standings will
+                     be updated on the site regularly.
+                                      
+   To qualify as a correct "hit," a death must be noted in one or more of
+   the following publications: New York Times, Los Angeles Times, U.S.A.
+                      Today, Time, Newsweek or People.
+                                      
+     Paid obituaries do not count; the death notice MUST appear in the
+      context of a news story, roundup item or editorial obituary. If
+   someone's death is not mentioned in one of the above publications, you
+                          will not receive credit.
+                                      
+    You will not receive credit for a death if you somehow contribute to
+   that person's demise. If there's any dispute over the exact date of a
+    celebrity's demise, information listed on the death certificate will
+                                  prevail.
+                                      
+    Dewey's Death Pool is open to residents of the 50 United States and
+      the District of Columbia who are 18 years or older. For complete
+                       rules, see the Official Rules.
+                                  [INLINE]
+                            home | entry | rules
+                                      
+     _________________________________________________________________
+                                      
+                       Back to Webb Page Confidential
+
+------- End of forwarded message -------
+
+
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: Julian Assange <proff@iq.org>
+Date: Thu, 15 Jan 1998 08:07:24 +0800
+To: "James A. Donald" <jamesd@echeque.com>
+Subject: Re: Crypto Kong penetration.
+In-Reply-To: <199801142049.MAA02259@proxy4.ba.best.com>
+Message-ID: <wx3eiqps5o.fsf@polysynaptic.iq.org>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+
+"James A. Donald" <jamesd@echeque.com> writes:
+
+>     -- 2
+> Since release there have been a very large number of hits on
+> the Kong documents, and mere 102 downloads of the program,
+> and 74 downloads of the source code.
+> 
+> The large number of source code downloads indicates that I am
+> only reaching the crypto techie audience, that for the most
+> part is already able to use PGP, not the non tech audience
+> that Crypto Kong was designed for.
+> 
+
+My first recomendation would be to change the name. Quickly.
+
+Cheers,
+Julian.
+
+
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: proff@iq.org
+Date: Thu, 19 Feb 1998 02:27:01 +0800
+To: nobody@REPLAY.COM (Anonymous)
+Subject: Re: Is spam really a problem?
+In-Reply-To: <199802181733.SAA26244@basement.replay.com>
+Message-ID: <19980218050405.1567.qmail@iq.org>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+
+> PS: I'm slightly anonymous in this message
+> because I fear that if I used my real name,
+> some jerk would decide to sign me up for
+> every spam source on the planet, to prove
+> a point.
+> 
+> M
+
+Too late. Someone subscribed you to cypherpunks
+already.
+
+Cheers,
+Julian.
+
+
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: Julian Assange <proff@iq.org>
+Date: Tue, 24 Feb 1998 12:20:41 -0800 (PST)
+To: "William H. Geiger III" <whgiii@invweb.net>
+Subject: Re: Fight ECHELON while the topic is hot!
+In-Reply-To: <199802241648.LAA15368@users.invweb.net>
+Message-ID: <wx7m6kiwl0.fsf@polysynaptic.iq.org>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+"William H. Geiger III" <whgiii@invweb.net> writes:
+
+> No not at all I just don't have any pie-in-the-sky daydreams that it will
+> mean squat! I have better things to do with my time than dealing with a
+
+Please, please go do better things.
+
+Cheers,
+Julian.
+
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: Julian Assange <proff@iq.org>
+Date: Fri, 27 Mar 1998 22:59:10 -0800 (PST)
+To: mgraffam@mhv.net
+Subject: Deniable Cryptography [was winnowing, chaffing etc]
+In-Reply-To: <Pine.LNX.3.96.980327182424.15973A-100000@localhost>
+Message-ID: <wxu38jfgiy.fsf@polysynaptic.iq.org>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+mgraffam@mhv.net writes:
+
+> I figure the best we can do is to hide the contents of S with crypto and
+> hide its existence through other means. Traditional stego works well 
+> for this latter goal, but it does not give us a way to cough up something
+> meaningful in place of S, which could be very handy.
+> 
+> In short, certainly the existence of S needs to be hidden, and it would be
+> best to do hide it in plain sight as it were, in a big junk pile with
+> everything else on the drive. 
+> 
+> Indexing this huge mess of data to allow for a practical system to work
+> with is certainly a challenge, and in all likelyhood impossible given the
+> parameters of the system.
+> 
+
+Marutukku (my rubber-hose proof filing system) addresses most of these
+technical issues, but I'd like to just comment on the best strategy
+game-theory wise, of the person wielding the rubber-hose.
+
+In Marutukku the number of encrypted extents (deniable "virtual"
+partitions) defaults to 16 (although is theoretically unlimited). As
+soon as you get over about 4 pass-phrases, the excuse "I can't recall"
+or "there's nothing else there" starts to sounding highly plauseable.
+
+Ordinarily best strategy for the rubber-hose wielder is to keep on
+beating keys out of (let us say, Alice) indefinitely till there are no
+keys left. However, and importantly, in Marutukku, *Alice* can never
+prove that she has handed over the last key. As Alice hands over more
+and more keys, her attackers can make observations like "the keys
+Alice has divulged correspond to 85% of the bits". However at no point
+can her attackers prove that the remaining 15% isn't simply
+unallocated space, and at no point can Alice, even if she wants to,
+divulge keys to 100% of the bits, in order to get the un-divulged
+portion down to 0%. An obvious point to make here is that
+fraction-of-total-data divulged is essentially meaningless, and both
+parties know it - the launch code extent may only take up .01% of the
+total bit-space.
+
+What I find interesting, is how this constraint on Alice's behaviour
+actually protects her from revealing her own keys, because each party,
+at the outset can make the following observations:
+
+Rubber-hose-squad: We will never be able to show that Alice has
+		   revealed the last of her keys. Further, even if
+		   Alice has co-operated fully and has revealed all of
+		   her keys, she will not be able to prove it.
+		   Therefor, we must assume that at every stage that
+		   Alice has kept secret information from us, and
+		   continue to beat her, even though she may have
+		   revealed the last of her keys. But the whole time
+		   we will feel uneasy about this because Alice may
+		   have co-operated fully. Alice will have realised this
+		   though, and so presumably it's going to be very hard
+		   to get keys out of her at all.
+
+
+Alice:		   (Having realised the above) I can never prove that I
+		   have revealed the last of my keys. In the end I'm
+		   bound for continued beating, even if I can buy
+		   brief respites by coughing up keys from time to
+		   time. Therefor, it would be foolish to divulge my
+		   most sensitive keys, because (a) I'll be that much
+		   closer to the stage where I have nothing left to
+		   divulge at all (it's interesting to note that this
+		   seemingly illogical, yet entirely valid argument of
+		   Alice's can protect the most sensitive of Alice's
+		   keys the "whole way though", like a form
+		   mathematical induction), and (b) the taste of truly
+		   secret information will only serve to make my
+		   aggressors come to the view that there is even
+		   higher quality information yet to come, re-doubling
+		   their beating efforts to get at it, even if I have
+		   revealed all. Therefor, my best strategy would be
+		   to (a) reveal no keys at all or (b) depending on
+		   the nature of the aggressors, and the psychology of
+		   the situation, very slowly reveal my "duress" and
+		   other low-sensitivity keys.
+
+Alice certainly isn't in for a very nice time of it (although she
+she's far more likely to protect her data).
+
+On the individual level, you would have to question whether you might
+want to be able to prove that, yes, infact you really have surrendered
+the last remaining key, at the cost of a far greater likelihood that
+you will. It really depends on the nature of your opponents.  Are they
+intelligent enough understand the deniable spect of the cryptosystem
+and come up with the above strategy? Determined to the extent they
+are will to invest the time and effort in wresting the last key out of
+you? Ruthless - do they say "Please", hand you a Court Order, or is it
+more of a Room 101 affair?
+
+But there's more to the story.
+
+Organisations and groups may have quite different goals in terms of
+key retention vs torture relief to the individuals that comprise them,
+even if their views are otherwise co-aligned. I'm not talking about
+some mega-complex multinational 8 level hierarchy. A simple democratic
+union of two or more people will exhibit this behaviour.
+
+When a member of a group, who uses conventional cryptography to
+protect group secrets is rubber-hosed, they have two choices (1)
+defecting (by divulging keys) in order to save themselves, at the cost
+of selling the other individuals in the group down the river or (2)
+staying loyal, protecting the group and in the process subjugating
+themselves continued torture.
+
+With Marutukku-style deniable cryptography, the benefits to the
+individual derived from choosing tactic (1) are largely
+eliminated. Individuals that are "otherwise loyal" to the group, will
+realise this and choose tactic (2).
+
+Presumably most people in the group do not want to be forced to give
+up their ability to choose defection. On the other hand, no one in the
+group wants anyone (other than themselves) in the group to be given
+the option of defecting against the group (and thus
+themselves). Provided no individual is certain* they are to be
+rubber-hosed, every individual will support the adoption of a
+group-wide Marutukku-style cryptographically deniable crypto-system.
+
+* Actually a complicated threshold.
+
+Cheers,
+Julian
+
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: Julian Assange <proff@iq.org>
+Date: Sat, 28 Mar 1998 08:42:53 -0800 (PST)
+To: "Marcus J. Ranum" <mjr@nfr.net>
+Subject: NRA support for crypto [was Rivest's Wheat & Chaff - A crypto alternative]
+In-Reply-To: <3.0.3.32.19980323132339.006a03e4@mail.clark.net>
+Message-ID: <wxafaan4vw.fsf_-_@polysynaptic.iq.org>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+"Marcus J. Ranum" <mjr@nfr.net> writes:
+
+> >Since when have you been a cryptographer, Marcus?
+> 
+> Ever since I independently re-invented ROT-12 at the age of 12. :)
+
+I guess that was a bit mean. I'm just not sure one is really a
+cryptographer till one is spending the majority of their time doing it
+and earning a living (or a lot of respect) due to the quality of the
+work produced. i.e dabbling in cryptography != I've made significant
+contributions to the state of the art (I know you have made useful
+contributions to other parts of the security world). We .... is often
+used as a psychological ploy, to convince people the argument that
+follows is their own. Given that I strongly disagreed with the
+substance of your message, perhaps I took a dislike to the We
+.... business a little too eagerly.
+
+> >> Has anyone considered approaching the NRA for support for
+> >> cryptography?? If it is a munition, isn't our right to use it
+> >> domestically protected under the second amendment, just like
+> >> our right to keep and bear arms?
+> >
+> >Guns are made for killing people. Terrorists use guns. Terrorists
+> >kill people. Cryptography is guns. Terrorists use cryptography.
+> >Cryptography kills people.  What a fantastic public relations ploy.
+> >The genius of it.
+> 
+> D'uh, that's what FBI is saying already!
+
+So your suggesting putting your weight behind a tactical metaphor of
+the FBI? Effectively letting them control the landscape of the debate,
+by implanting into the public's minds that guns equal cryptography.
+
+Ok.
+
+You now have a situation where all strong cryptography is out-lawed
+(err, when was the last time you purchased a A42 tank cannon?)
+domestically, everything requires export permits (wadda ya mean I can't
+post my 10 gauge to Zurich without a license?!) and weak cryptography
+is exposed to a whole host of restrictions, including key size
+limitation (small arms only), speed limitations (it's dangerous to be
+able to encrypt too many messages quickly and automatically), usage
+registration (1 32 bit 8 round IDEA cipher and 2 40 bit barrel-loaded
+RC4's in farmer Jones' bedroom), cooling off periods (can't let people
+encrypt on a 'whim), exclusion of un-desirables (you want a crypto
+license and you haven't been in the state 3 months/had a psychiatric
+illness/were convicted of an offence/are under the age of 21/listen to
+NPR?!), necessity (I need that there 56 bit 8 rounder for rabbit
+'crypting; I had to encrypt, officer, in a suburban environment - it was
+self defence against hardened criminal hackers!).
+
+> Cryptography is a tool for liberty! Cryptography was used to
+> save lives in the war! It's been used throughout history by
+> freedom loving men and women to fight oppression! It's as
+> American as apple pie!
+
+Breaking cryptography saved lives in the war, this is extensively
+documented over hundreds of clearly defined cases [see Kahn's epic
+work]. How many lives both-sides using cryptography saved is
+intangible. I suspect the completely unreal situation of all-sides
+having open communications would have saved a truly huge number of
+lives.
+
+> >> I will give up one time pad when you pry it from my cold dead
+> >> left hand. My rifle will be in my right hand.
+> >
+> >Tell me this is fabricated Macrus.
+> 
+> I wrote that. What's your beef? Having a bad hair day or
+> something?
+
+<shrug> I honnestly believed you had been done over by D. Vulis there
+	for a moment.
+
+Cheers,
+Julian.
+
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: Julian Assange <proff@iq.org>
+Date: Sat, 20 Jun 1998 11:40:35 -0700 (PDT)
+To: ukcrypto@maillist.ox.ac.uk
+Subject: AUcrypto mailinglist
+Message-ID: <19980620184014.22630.qmail@iq.org>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+
+With things starting to heat up here in Australia (DoD/DSD has
+recently taken to making some exceptionally nasty noises about
+prosecuting Eric Young, Tim Hudson and the rest of the Australian
+CryptoMozilla team). I'd like to remind everyone who's interested in
+aussie/nz crypto issues of the aucrypto mailing list.
+
+                    _   _   _  ____ ______   ______ _____ ___
+                   / \ | | | |/ ___|  _ \ \ / /  _ \_   _/ _ \
+                  / _ \| | | | |   | |_) \ V /| |_) || || | | |
+                 / ___ \ |_| | |___|  _ < | | |  __/ | || |_| |
+                /_/   \_\___/ \____|_| \_\|_| |_|    |_| \___/
+
+                      Australasian & Pacific Cryptography
+
+               mail the word "subscribe" to aucrypto-request@suburbia.net
+
+                                     or
+
+              mail the word "subscribe" to aucrypto-d-request@suburbia.net
+                            (AUCRYPTO weekly digest)
+
+
+WHEN YOU HAVE SUBSCRIBED
+------------------------
+
+    Send in a brief synopsis of who you are and why you are interested
+    in AUCRYPTO as your first message to the list (this helps
+    to stimulate discussion and debate as well as provide a sense
+    of the AUCRYPTO community). As a [small] example:
+
+      "Hello AUCRYPTO! My name is Sara Harding. I'm a technical services
+       officer working at the AFP (Australian Federal Police), specialising
+       in cryptogrpahic issues."
+
+SUBSCRIBING
+-----------
+
+Send mail to:
+
+        aucrypto-request@suburbia.net
+or
+        aucrypto-d-request@suburbia.net (AUCRYPTO digest)
+
+with the subject or body of:
+
+        subscribe
+
+UN-SUBSCRIBING
+-------------
+
+Send mail to:
+
+        aucrypto-request@suburbia.net
+or
+        aucrypto-d-request@suburbia.net (AUCRYPTO digest)
+
+with the subject or body of:
+
+        unsubscribe aucrypto
+
+POSTING
+-------
+
+To send a message to the list, address it to:
+
+        aucrypto@suburbia.net
+
+Messages under 700 bytes in size will not be accepted. Send your
+one-liners to nobody@nowhere.org.
+
+REPLYING
+--------
+
+If you are replying to a message already on the AUCRYPTO list using
+your mail programs reply facility you may have to change the reply
+address to aucrypto@suburbia.net. This is because the AUCRYPTO mailing
+list program is configured to have return replies sent the author
+in order to avoid receiving the replies of misconfigured "vacation"
+programs which automatically send email saying "I've gone to the
+moon for two weeks to hunt rare bits".
+
+ARCHIVES
+--------
+
+Monthly back issues of aucrypto since January 96 are available from:
+
+        ftp://suburbia.net/pub/mailinglists/aucrypto
+
+You can also instruct the mailing list processor to automatically scan and
+retrive messages from the archive. It understands the following commands:
+
+        get filename ...
+        ls directory ...
+        egrep case_insensitive_regular_expression filename ...
+        maxfiles nnn
+        version
+
+        Aliases for 'get': send, sendme, getme, gimme, retrieve, mail
+        Aliases for 'ls': dir, directory, list, show
+        Aliases for 'egrep': search, grep, fgrep, find
+
+        Lines starting with a '#' are ignored.
+        Multiple commands per mail are allowed.
+        Setting maxfiles to zero will remove the limit (to protect you against
+        yourself no more than maxfiles files will be returned per request).
+        Egrep supports most common flags.
+
+        Examples:
+        ls vomume96 (for aucrypto digest)
+        ls latest (the latest directory containes the archived messages)
+        get latest/12
+        egrep some.word latest/*
+
+TECHNICAL
+---------
+
+The list processor software is based on the excellent Procmail/Smartlist
+by Stephen R. van den Berg <berg@pool.informatik.rwth-aachen.de> with
+some minor extensions by Julian Assange <proff@suburbia.net>.
+
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: "Trei, Peter" <ptrei@securitydynamics.com>
+Date: Mon, 22 Jun 1998 06:42:55 -0700 (PDT)
+To: "'cypherpunks@toad.com>
+Subject: Eric Young: Zimmerman redux?
+Message-ID: <D104150098E6D111B7830000F8D90AE80178D9@exna02.securitydynamics.com>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+Date: 20 Jun 1998 18:40:14 -0000 
+From: Julian Assange <proff@iq.org> 
+To: ukcrypto@maillist.ox.ac.uk 
+
+With things starting to heat up here in Australia (DoD/DSD has 
+recently taken to making some exceptionally nasty noises about 
+prosecuting Eric Young, Tim Hudson and the rest of the Australian 
+CryptoMozilla team). I'd like to remind everyone who's interested in 
+aussie/nz crypto issues of the aucrypto mailing list. 
+<snip> 
+                      Australasian & Pacific Cryptography 
+
+               mail the word "subscribe" to aucrypto-request@suburbia.net 
+
+
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: proff@suburbia.net
+Date: Tue, 25 Aug 1998 10:56:06 -0700 (PDT)
+To: cypherpunks@toad.com
+Subject: Is hate code speech?
+Message-ID: <19980825175524.13582.qmail@suburbia.net>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+IS YOUR FAVORITE COMPUTER PROGRAM RACIST?
+
+Texas programmer sues former employer over offensive code.
+
+
+When Willa Jackson started working the night shift at Integrated
+Systech in Austin, Texas, she felt she was entering a world filled with
+opportunity. Jackson had just completed three years of intensive course
+work in computer programming at a local community college and, at the
+age of 47, had recently been hired by the successful software
+developer. Her night-shift position at IS was to be Jackson's first
+non-minimum wage job.
+
+
+But that optimism soon turned to shame and then anger as Jackson
+discovered that many of her colleagues at IS were accustomed to making
+racist jokes in the office. In fact, the epithets were never actually
+uttered in Jackson's presence, they were encoded within the dozens of
+software applications being developed at IS.
+
+
+Her painful discovery occurred less than one month after she began
+working as an entry-level programming assistant. It was Jackson's
+responsibility to find bugs in sections of code that other,
+higher-level IS programmers produced during the day. But when Jackson
+-- an African-American woman who hopes to one day launch her own
+software startup -- began to dig deeper into a faulty section of source
+code she was mortified by what she found.
+
+
+Programmers at the company had been using racist monikers and explicit
+sexual language in the variables used by their programs to sort
+information. In one instance, a program had been instructed to "fetch
+watermelons" and "somefriedchicken" when handling a certain procedure.
+The handler had even been dubbed "pickaninny" and was only one of
+several dozen like sequences embedded in IS programs designed for home
+and office use.
+
+
+When Jackson showed the racist code to her supervisor she was assured
+that IS would act decisively to reprimand and possibly even dismiss the
+offending employee. But as weeks passed and no one approached Jackson
+with a follow-up to her complaint, she began to suspect that no
+disciplinary action would be forthcoming. At that point, Jackson began
+to pore over the mountains of used code that IS had stockpiled over the
+past six years.
+
+
+Much to her dismay, Jackson discovered derogatory and occasionally
+violent terms inside the programming language used by almost all IS
+software programs. "It went all the way back to the first version of
+ISDisk," explains an incredulous Jackson, "and they never bothered to
+hide it." Shortly after she had printed out over a thousand pages of
+tainted code, Jackson hired an attorney and filed a $10 million dollar
+lawsuit against the profitable software firm.
+
+
+Just who is responsible for the recurring use of discriminatory
+language in the company's computer code is still a mystery. IS
+executives have issued several public apologies since the lawsuit
+began, but they have yet to cooperate with the investigation into its
+allegedly hostile work environment. In 1996, Texaco paid out $140
+million to resolve a similar lawsuit brought by its minority employees.
+But labor law experts speculate that the IS case may never be resolved
+due to the unprecedented circumstances of the alleged misconduct.
+
+
+"No jury in this state will believe that the code Jackson found is
+speech," argues Mitch Shapson, an attorney with  the labor relations
+firm of Stennis, Shapson & Velasquez. "Even if they did think the
+messages hidden inside the programs were offensive," continues Shapson,
+"it would be like trying an auto manufacturer for putting a
+Swastika-shaped part in your car's engine."
+
+
+Jackson, who is now working as a full-time programmer at Dell Computers
+in San Antonio, is not willing to give up her fight against IS despite
+the slim chances of a legal victory. "At this point, I'm not interested
+in the money," claims an unbowed Jackson, "I only want the public to
+think twice about the kinds of hateful messages that may be hidden
+inside the software they use everyday."
+
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: Julian Assange <proff@iq.org>
+Date: Thu, 10 Sep 1998 05:10:42 +0800
+To: cypherpunks@Algebra.COM
+Subject: cypherpunks archive
+Message-ID: <19980910100541.10897.qmail@iq.org>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+
+
+I'm looking for a/the cypherpunks archive, particularly one that
+covers 92-present. infinity.nus.sg doesn't seem to work anymore.
+
+Cheers,
+Julian.
+
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: jnbailly@west.raytheon.com
+Date: Tue, 22 Sep 1998 15:53:17 +0800
+To: proff@iq.org
+Subject: Re[2]: ArcotSign (was Re: Does security depend on hardware?)
+Message-ID: <0EZP00M0MDZ7T6@mail.hac.com>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+     Woah....  I hate to interject noise, but I have to comment.  Maybe 
+     Bruce's reply WAS a bit curt and not terribly helpful.  But it's 
+     better to just let it drop, and not resort to criticizing typos.  I'm 
+     a member of this list in the hopes that I'll learn something.  While 
+     it's true that I didn't learn anything from Bruce's reply, I don't 
+     think anyone gains anything from grammar/spelling corrections!
+     
+     *smile*
+     Jacob
+
+
+______________________________ Reply Separator _________________________________
+Subject: Re: ArcotSign (was Re: Does security depend on hardware?)
+Author:  proff@iq.org at mime
+Date:    9/22/98 10:40 AM
+
+
+> >the legitimate user has, excepting the 'remembered secret'. Or is 
+> >there anything wrong with my logic?
+>
+> Yes.  There is something wrong with you logic. 
+>
+> Bruce
+> ********************************************************************** 
+> Bruce Schneier, President, Counterpane Systems     Phone: 612-823-1098
+     
+There's something wrong with you grammer.
+     
+Cheers,
+Julian.
+
+
+
+
+RFC-822-headers:
+Received: from CONVERSION-DAEMON by mail.hac.com (PMDF V5.1-12 #26580)
+ id <0EZP00401AHMT4@mail.hac.com> for "jacob n bailly"@mime.mail.hac.com; Tue,
+ 22 Sep 1998 12:37:00 -0700 (PDT)
+Received: from PROCESS-DAEMON by mail.hac.com (PMDF V5.1-12 #26580)
+ id <0EZP00401AHJSC@mail.hac.com> for "jacob n bailly"@mime.mail.hac.com; Tue,
+ 22 Sep 1998 12:36:58 -0700 (PDT)
+Received: from fw-tu05.hac.com by mail.hac.com (PMDF V5.1-12 #26580)
+ with ESMTP id <0EZP0028FAHI2D@mail.hac.com> for
+ "jacob n bailly"@mime.mail.hac.com; Tue, 22 Sep 1998 12:36:56 -0700 (PDT)
+Received: from toad.com ([140.174.2.1]) by fw-tu05.hac.com (8.9.0/8.9.0)
+ with ESMTP id MAA16615 for <jnbailly@west.raytheon.com>; Tue,
+ 22 Sep 1998 12:38:01 -0700 (MST)
+Received: (from majordom@localhost) by toad.com (8.7.5/8.7.3)
+ id KAA03863 for coderpunks-outgoing; Tue, 22 Sep 1998 10:40:19 -0700 (PDT)
+Received: from iq.org (proff@frame-gw.iq.org [203.4.184.233])
+ by toad.com (8.7.5/8.7.3) with SMTP id KAA03857 for <coderpunks@toad.com>;
+ Tue, 22 Sep 1998 10:40:13 -0700 (PDT)
+Received: (qmail 17488 invoked by uid 110); Tue, 22 Sep 1998 17:40:08 +0000
+Date: Wed, 23 Sep 1998 03:40:08 +1000 (EST)
+From: proff@iq.org
+Subject: Re: ArcotSign (was Re: Does security depend on hardware?)
+In-reply-to: <4.0.2.19980922114142.00956610@mail.visi.com>
+Sender: owner-coderpunks@toad.com
+Message-id: <19980922174008.17487.qmail@iq.org>
+MIME-version: 1.0
+X-Mailer: ELM [version 2.4ME+ PL28 (25)]
+Content-transfer-encoding: 7BIT
+Precedence: bulk
+
+
+
+
+From cypherpunks@MHonArc.venona  Wed Dec 17 23:17:14 2003
+From: proff@iq.org
+Date: Tue, 22 Sep 1998 12:38:31 +0800
+To: schneier@counterpane.com (Bruce Schneier)
+Subject: Re: ArcotSign (was Re: Does security depend on hardware?)
+In-Reply-To: <4.0.2.19980922114142.00956610@mail.visi.com>
+Message-ID: <19980922174008.17487.qmail@iq.org>
+MIME-Version: 1.0
+Content-Type: text/plain
+
+
+
+> >the legitimate user has, excepting the 'remembered secret'. Or is
+> >there anything wrong with my logic?
+> 
+> Yes.  There is something wrong with you logic.
+> 
+> Bruce
+> **********************************************************************
+> Bruce Schneier, President, Counterpane Systems     Phone: 612-823-1098
+
+There's something wrong with you grammer.
+
+Cheers,
+Julian.
+
+
+
+
+

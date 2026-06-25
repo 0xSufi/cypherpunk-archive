@@ -1,0 +1,120 @@
+<!-- MHonArc v2.4.3 -->
+<!--X-Subject: Re: proliferations of voicesystems -->
+<!--X-From-R13: Fubznf Uenag Sqjneqf <grqjneqfNfep.hzq.rqh> -->
+<!--X-Date: Sun, 27 Aug 95 14:01:11 PDT -->
+<!--X-Message-Id: Pine.SUN.3.91.950827163727.29741D&#45;100000@pipa.src.umd.edu -->
+<!--X-Content-Type: text/plain -->
+<!--X-Reference: Pine.SUN.3.91.950827153918.29699B&#45;100000@pipa.src.umd.edu -->
+<!--X-Head-End-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Re: proliferations of voicesystems</TITLE>
+<LINK REV="made" HREF="mailto:tedwards@src.umd.edu">
+</HEAD>
+<BODY>
+<!--X-Body-Begin-->
+<!--X-User-Header-->
+<!--X-User-Header-End-->
+<!--X-TopPNI-->
+<HR>
+[<A HREF="msg01360.html">Date Prev</A>][<A HREF="msg01356.html">Date Next</A>][<A HREF="msg01358.html">Thread Prev</A>][<A HREF="msg01341.html">Thread Next</A>][<A HREF="index.html#01363">Date Index</A>][<A HREF="threads.html#01363">Thread Index</A>]
+<!--X-TopPNI-End-->
+<!--X-MsgBody-->
+<!--X-Subject-Header-Begin-->
+<H1>Re: proliferations of voicesystems</H1>
+<HR>
+<!--X-Subject-Header-End-->
+<!--X-Head-of-Message-->
+<UL>
+<LI><em>To</em>: Tobin T Fricke &lt;<A HREF="/cdn-cgi/l/email-protection#92f6e0a0a4a3d2f1fef7e4f7fef3fcf6bcd4e0f7f7fcf7e6bcd7f6e7"><span class="__cf_email__" data-cfemail="01657333373041626d6477646d606f652f477364646f64752f446574">[email&#160;protected]</span></A>&gt;, <A HREF="/cdn-cgi/l/email-protection#f093898098958280859e9b83b0849f9194de939f9d"><span class="__cf_email__" data-cfemail="fb98828b939e898b8e959088bb8f949a9fd5989496">[email&#160;protected]</span></A></LI>
+<LI><em>Subject</em>: Re: proliferations of voicesystems</LI>
+<LI><em>From</em>: Thomas Grant Edwards &lt;<A HREF="/cdn-cgi/l/email-protection#9de9f8f9eafceff9eeddeeeffeb3e8f0f9b3f8f9e8"><span class="__cf_email__" data-cfemail="2f5b4a4b584e5d4b5c6f5c5d4c015a424b014a4b5a">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Date</em>: Sun, 27 Aug 1995 16:59:34 -0400 (EDT)</LI>
+<LI><em>In-Reply-To</em>: &lt;<A HREF="msg01358.html"><span class="__cf_email__" data-cfemail="0b5b62656e25585e45253825323a25323e3b33393c3a3e38323a332539323d323249263a3b3b3b3b3b4b7b627b6a25787968257e666f256e6f7e">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Sender</em>: <A HREF="/cdn-cgi/l/email-protection#2b445c454e590e196f48525b434e595b5e4540586b5f444a4f05484446"><span class="__cf_email__" data-cfemail="7619011813045b150f061e13040603181d0536021917125815191b">[email&#160;protected]</span></A></LI>
+</UL>
+<!--X-Head-of-Message-End-->
+<!--X-Head-Body-Sep-Begin-->
+<HR>
+<!--X-Head-Body-Sep-End-->
+<!--X-Body-of-Message-->
+<PRE>On Sun, 27 Aug 1995, Thomas Grant Edwards wrote:
+
+&gt; There is a standards track for real-time audio and video communications.  
+&gt; Seems to me the hard part is defining codecs, the easy part is dropping 
+&gt; in crypto.
+
+See <A  HREF="ftp://gaia.cs.umass.edu/pub/hgschulz/rtp/draft-ietf-avt-rtp-06.txt">ftp://gaia.cs.umass.edu/pub/hgschulz/rtp/draft-ietf-avt-rtp-06.txt</A>
+for more information on the RTP standard.
+
+See <A  HREF="ftp://gaia.cs.umass.edu/pub/hgschulz/rtp/draft-ietf-avt-profile-04.txt">ftp://gaia.cs.umass.edu/pub/hgschulz/rtp/draft-ietf-avt-profile-04.txt</A>
+for the use of RTP in video and audio conferencing.  This draft 
+recommends the following audio encodings:
+
+  name nom.  sampling  rate type frame description
+                    Hz  kb/s S/F  ms
+ _________________________________________________________________________
+  L8            11025  88.2 S           8-bit linear, offset
+  L16           48000   768 S           16-bit linear, 2's complement
+  L16           44100 705.6 S
+  L16           22050 352.8 S
+  L16           11025 176.4 S
+  G722          16000    64 S           CCITT/ITU-T subband ADPCM
+  PCMU           8000    64 S           CCITT/ITU-T mu-law PCM
+  PCMA           8000    64 S           CCITT/ITU-T A-law PCM
+  G721           8000    32 S           CCITT/ITU-T ADPCM
+  IDVI           8000    32 S           Intel/DVI ADPCM [IMA]
+  IDVI          16000    64 S           Intel/DVI ADPCM [IMA]
+  G723           8000    24 S           CCITT/ITU-T ADPCM
+  GSM            8000    13 F    20    RTE/LTP GSM 06.10
+  1016           8000   4.8 F    30    CELP
+ _________________________________________________________________________
+
+Some of these seem perfectly appropriate for 28.8 kbps transmission, even 
+with the overhead of a PPP dialup connection.  
+
+
+
+
+</PRE>
+
+<!--X-Body-of-Message-End-->
+<!--X-MsgBody-End-->
+<!--X-Follow-Ups-->
+<HR>
+<!--X-Follow-Ups-End-->
+<!--X-References-->
+<UL><LI><STRONG>References</STRONG>:
+<UL>
+<LI><STRONG><A NAME="01358" HREF="msg01358.html">Re: proliferations of voicesystems</A></STRONG>
+<UL><LI><EM>From:</EM> Thomas Grant Edwards &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="99edfcfdeef8ebfdead9eaebfab7ecf4fdb7fcfdec">[email&#160;protected]</a>&gt;</LI></UL></LI>
+</UL></LI></UL>
+<!--X-References-End-->
+<!--X-BotPNI-->
+<UL>
+<LI>Prev by Date:
+<STRONG><A HREF="msg01360.html">Re: Florida Drivers Permits</A></STRONG>
+</LI>
+<LI>Next by Date:
+<STRONG><A HREF="msg01356.html">Re: proliferation of voicesystems</A></STRONG>
+</LI>
+<LI>Prev by thread:
+<STRONG><A HREF="msg01358.html">Re: proliferations of voicesystems</A></STRONG>
+</LI>
+<LI>Next by thread:
+<STRONG><A HREF="msg01341.html">Greetings</A></STRONG>
+</LI>
+<LI>Index(es):
+<UL>
+<LI><A HREF="index.html#01363"><STRONG>Date</STRONG></A></LI>
+<LI><A HREF="threads.html#01363"><STRONG>Thread</STRONG></A></LI>
+</UL>
+</LI>
+</UL>
+
+<!--X-BotPNI-End-->
+<!--X-User-Footer-->
+<!--X-User-Footer-End-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></BODY>
+</HTML>

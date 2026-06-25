@@ -1,0 +1,116 @@
+<!-- MHonArc v2.4.3 -->
+<!--X-Subject: Re: SSL trouble -->
+<!--X-From-R13: [nex <znexNybpuneq.pbz.nh> -->
+<!--X-Date: Mon, 28 Aug 95 17:25:13 PDT -->
+<!--X-Message-Id: 199508282326.AA32757@junkers.lochard.com.au -->
+<!--X-Content-Type: text -->
+<!--X-Reference: 199508281852.OAA22478@detroit.freenet.org -->
+<!--X-Head-End-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Re: SSL trouble</TITLE>
+<LINK REV="made" HREF="mailto:mark@lochard.com.au">
+</HEAD>
+<BODY>
+<!--X-Body-Begin-->
+<!--X-User-Header-->
+<!--X-User-Header-End-->
+<!--X-TopPNI-->
+<HR>
+[<A HREF="msg01440.html">Date Prev</A>][<A HREF="msg01407.html">Date Next</A>][<A HREF="msg01400.html">Thread Prev</A>][<A HREF="msg01394.html">Thread Next</A>][<A HREF="index.html#01441">Date Index</A>][<A HREF="threads.html#01441">Thread Index</A>]
+<!--X-TopPNI-End-->
+<!--X-MsgBody-->
+<!--X-Subject-Header-Begin-->
+<H1>Re: SSL trouble</H1>
+<HR>
+<!--X-Subject-Header-End-->
+<!--X-Head-of-Message-->
+<UL>
+<LI><em>To</em>: <A HREF="/cdn-cgi/l/email-protection#accdce989d9decc8c9d8dec3c5d882cadec9c9c2c9d882c3decb"><span class="__cf_email__" data-cfemail="1e7f7c2a2f2f5e7a7b6a6c71776a30786c7b7b707b6a30716c79">[email&#160;protected]</span></A></LI>
+<LI><em>Subject</em>: Re: SSL trouble</LI>
+<LI><em>From</em>: Mark &lt;<A HREF="/cdn-cgi/l/email-protection#432e223128032f2c202b2231276d202c2e6d2236"><span class="__cf_email__" data-cfemail="ef828e9d84af83808c878e9d8bc18c8082c18e9a">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Date</em>: Tue, 29 Aug 1995 10:26:19 +1000 (E  )</LI>
+<LI><em>Cc</em>: <A HREF="/cdn-cgi/l/email-protection#3053494058554240455e5b4370445f51541e535f5d"><span class="__cf_email__" data-cfemail="13706a637b766163667d786053677c72773d707c7e">[email&#160;protected]</span></A></LI>
+<LI><em>In-Reply-To</em>: &lt;<A HREF="msg01400.html"><span class="__cf_email__" data-cfemail="ac9d9595999c949e949d94999e82e3eded9e9e989b94ecc8c9d8dec3c5d882cadec9c9c2c9d882c3decb">[email&#160;protected]</span></A>&gt; from "David R. Conrad" at Aug 28, 95 02:52:34 pm</LI>
+<LI><em>Sender</em>: <A HREF="/cdn-cgi/l/email-protection#7b140c151e095e493f18020b131e090b0e1510083b0f141a1f55181416"><span class="__cf_email__" data-cfemail="84ebf3eae1f6a9e7fdf4ece1f6f4f1eaeff7c4f0ebe5e0aae7ebe9">[email&#160;protected]</span></A></LI>
+</UL>
+<!--X-Head-of-Message-End-->
+<!--X-Head-Body-Sep-Begin-->
+<HR>
+<!--X-Head-Body-Sep-End-->
+<!--X-Body-of-Message-->
+<PRE>&gt;Patrick Horgan &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="afdfcedbddc6ccc4eff9caddc6dbd681ece0e2">[email&#160;protected]</a>&gt; writes:
+&gt;&gt;I did a distributed scheme for something else that had two levels, a master
+&gt;&gt;and a group of slaves.  Only the slaves talked to the master.  For this 
+&gt;&gt;effort I think a variation of the idea would be better.  Have all of the
+&gt;&gt;brutes contact the master, who will, in the first transaction assign them
+&gt;&gt;to the next slave in a round-robin fashion.
+&gt;
+&gt;Why not just have the brutes pick a slave at random?  Of course, you need
+&gt;to give them a complete list of slaves to choose from.  But then the only
+&gt;difference between the master and the slaves will be that the master
+&gt;doesn't get any keyspace (it's got it all to begin with) and doesn't
+&gt;report any results upward.
+
+Better to include in the clients a list of all slaves and have the initial
+contact to a slave random, maybe weighted by network proximity, and either
+have the clients cycle to each slave with each ACK, or have the slave TELL
+the clients what server to ACK to next, based on slave to slave balancing.
+Slaves could tune their pointers to faster slaves and transparently handle
+crashed slaves
+
+The idea is to have all the slaves working evenly, assuming they are on equal
+nets and equal machines. If not then you can have the slaves tell clients to
+only point to a weaker slave once in a while.
+
+I dont think advertising the master is a good idea, better to have the slaves
+talking to it only. A backup mirror master would be worthwhile too.
+
+Web people would most likely have to communicate with the one central http
+server as you have to Keep It Simple for them.
+
+Comments?
+
+Mark
+</PRE>
+
+<!--X-Body-of-Message-End-->
+<!--X-MsgBody-End-->
+<!--X-Follow-Ups-->
+<HR>
+<!--X-Follow-Ups-End-->
+<!--X-References-->
+<UL><LI><STRONG>References</STRONG>:
+<UL>
+<LI><STRONG><A NAME="01400" HREF="msg01400.html">Re: SSL trouble</A></STRONG>
+<UL><LI><EM>From:</EM> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="45242771747405212031372a2c316b233720202b20316b2a3722">[email&#160;protected]</a> (David R. Conrad)</LI></UL></LI>
+</UL></LI></UL>
+<!--X-References-End-->
+<!--X-BotPNI-->
+<UL>
+<LI>Prev by Date:
+<STRONG><A HREF="msg01440.html">Re: Florida Drivers Permits</A></STRONG>
+</LI>
+<LI>Next by Date:
+<STRONG><A HREF="msg01407.html">Re: Florida Drivers Permits</A></STRONG>
+</LI>
+<LI>Prev by thread:
+<STRONG><A HREF="msg01400.html">Re: SSL trouble</A></STRONG>
+</LI>
+<LI>Next by thread:
+<STRONG><A HREF="msg01394.html">Re: SSL trouble</A></STRONG>
+</LI>
+<LI>Index(es):
+<UL>
+<LI><A HREF="index.html#01441"><STRONG>Date</STRONG></A></LI>
+<LI><A HREF="threads.html#01441"><STRONG>Thread</STRONG></A></LI>
+</UL>
+</LI>
+</UL>
+
+<!--X-BotPNI-End-->
+<!--X-User-Footer-->
+<!--X-User-Footer-End-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></BODY>
+</HTML>

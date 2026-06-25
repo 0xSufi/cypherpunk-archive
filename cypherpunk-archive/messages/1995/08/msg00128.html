@@ -1,0 +1,108 @@
+<!-- MHonArc v2.4.3 -->
+<!--X-Subject: Re: NYET&#45;&#45;attempted formal specs (again) -->
+<!--X-From-R13: shgcyrkNcfrhqbalz.pbz (Thgcyrk) -->
+<!--X-Date: Thu, 3 Aug 95 02:06:05 PDT -->
+<!--X-Message-Id: 9508030905.AA15886@cs.umass.edu -->
+<!--X-Content-Type: text/plain -->
+<!--X-Reference: Pine.3.89.9508020848.A4868&#45;0100000@maria.bga.com -->
+<!--X-Head-End-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Re: NYET--attempted formal specs (again)</TITLE>
+<LINK REV="made" HREF="mailto:futplex@pseudonym.com">
+</HEAD>
+<BODY>
+<!--X-Body-Begin-->
+<!--X-User-Header-->
+<!--X-User-Header-End-->
+<!--X-TopPNI-->
+<HR>
+[<A HREF="msg00175.html">Date Prev</A>][<A HREF="msg00133.html">Date Next</A>][<A HREF="msg00115.html">Thread Prev</A>][<A HREF="msg00153.html">Thread Next</A>][<A HREF="index.html#00128">Date Index</A>][<A HREF="threads.html#00128">Thread Index</A>]
+<!--X-TopPNI-End-->
+<!--X-MsgBody-->
+<!--X-Subject-Header-Begin-->
+<H1>Re: NYET--attempted formal specs (again)</H1>
+<HR>
+<!--X-Subject-Header-End-->
+<!--X-Head-of-Message-->
+<UL>
+<LI><em>To</em>: <A HREF="/cdn-cgi/l/email-protection#43203a332b263133362d283003372c22276d202c2e"><span class="__cf_email__" data-cfemail="4d2e343d25283f3d3823263e0d39222c29632e2220">[email&#160;protected]</span></A> (Cypherpunks Mailing List)</LI>
+<LI><em>Subject</em>: Re: NYET--attempted formal specs (again)</LI>
+<LI><em>From</em>: <A HREF="/cdn-cgi/l/email-protection#d5b3a0a1a5b9b0ad95a5a6b0a0b1babbacb8fbb6bab8"><span class="__cf_email__" data-cfemail="7c1a09080c1019043c0c0f19091813120511521f1311">[email&#160;protected]</span></A> (Futplex)</LI>
+<LI><em>Date</em>: Thu, 3 Aug 1995 05:05:55 -0400 (EDT)</LI>
+<LI><em>In-Reply-To</em>: &lt;<A HREF="msg00091.html"><span class="__cf_email__" data-cfemail="46162f28236875687e7f687f73767e7674767e727e6807727e707e6b76777676767676062b27342f27682421276825292b">[email&#160;protected]</span></A>&gt; from "Nathan Zook" at Aug 2, 95 08:52:50 am</LI>
+<LI><em>Reply-To</em>: <A HREF="/cdn-cgi/l/email-protection#492a3039212c3b393c27223a093d26282d672a2624"><span class="__cf_email__" data-cfemail="73100a031b160103061d180033071c12175d101c1e">[email&#160;protected]</span></A> (Cypherpunks Mailing List)</LI>
+<LI><em>Sender</em>: <A HREF="/cdn-cgi/l/email-protection#5f3028313a2d7a6d1b3c262f373a2d2f2a31342c1f2b303e3b713c3032"><span class="__cf_email__" data-cfemail="f09f879e9582dd93898098958280859e9b83b0849f9194de939f9d">[email&#160;protected]</span></A></LI>
+</UL>
+<!--X-Head-of-Message-End-->
+<!--X-Head-Body-Sep-Begin-->
+<HR>
+<!--X-Head-Body-Sep-End-->
+<!--X-Body-of-Message-->
+<PRE>Nathan Zook writes:
+&gt; The NYET-software runs as superuser on the ISP's machine.  All minor
+&gt; accounts have a corresponding configuration file sitting in their
+&gt; account owner's parent's directory, which is locked with read/write by
+&gt; owner only flags.  The correspondence between minor and parent
+&gt; accounts sits in a file owned by root and similiarly locked.
+
+Just a minor technical comment:
+Based on my rather limited experience lurking on the firewalls list, I
+believe the preferred security-conscious method of running such daemons
+involves _not_ giving them su/root privileges.  Dr. FBC's thttp, for example,
+runs as a user named, e.g., "www" with pretty ordinary privileges. They are
+also often run in a chroot()ed "jail", so that the process can't see any
+directories outside the tree artifically rooted in its home directory. You'd
+then need some mechanism for the `rents to submit configuration updates to
+the imprisoned daemon, I suppose.  Perhaps digitally-signed email....
+
+-Futplex &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="63051617130f061b2313100616070c0d1a0e4d000c0e">[email&#160;protected]</a>&gt;
+"Before you started tokin' you used to have a brain, but now you don't get
+even the simplest of things...." -Offspring
+</PRE>
+
+<!--X-Body-of-Message-End-->
+<!--X-MsgBody-End-->
+<!--X-Follow-Ups-->
+<HR>
+<UL><LI><STRONG>Follow-Ups</STRONG>:
+<UL>
+<LI><STRONG><A NAME="00153" HREF="msg00153.html">Re: NYET--attempted formal specs (again)</A></STRONG>
+<UL><LI><EM>From:</EM> Nathan Zook &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="8be5f1e4e4e0cbe9eceaa5e8e4e6">[email&#160;protected]</a>&gt;</LI></UL></LI>
+</UL></LI></UL>
+<!--X-Follow-Ups-End-->
+<!--X-References-->
+<UL><LI><STRONG>References</STRONG>:
+<UL>
+<LI><STRONG><A NAME="00091" HREF="msg00091.html">NYET--attempted formal specs (again)</A></STRONG>
+<UL><LI><EM>From:</EM> Nathan Zook &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="80eefaefefebc0e2e7e1aee3efed">[email&#160;protected]</a>&gt;</LI></UL></LI>
+</UL></LI></UL>
+<!--X-References-End-->
+<!--X-BotPNI-->
+<UL>
+<LI>Prev by Date:
+<STRONG><A HREF="msg00175.html">Re: Provably Correct Crypto?</A></STRONG>
+</LI>
+<LI>Next by Date:
+<STRONG><A HREF="msg00133.html">Re: US vs Overseas Banks</A></STRONG>
+</LI>
+<LI>Prev by thread:
+<STRONG><A HREF="msg00115.html">Re: NYET--attempted formal specs (again)</A></STRONG>
+</LI>
+<LI>Next by thread:
+<STRONG><A HREF="msg00153.html">Re: NYET--attempted formal specs (again)</A></STRONG>
+</LI>
+<LI>Index(es):
+<UL>
+<LI><A HREF="index.html#00128"><STRONG>Date</STRONG></A></LI>
+<LI><A HREF="threads.html#00128"><STRONG>Thread</STRONG></A></LI>
+</UL>
+</LI>
+</UL>
+
+<!--X-BotPNI-End-->
+<!--X-User-Footer-->
+<!--X-User-Footer-End-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></BODY>
+</HTML>

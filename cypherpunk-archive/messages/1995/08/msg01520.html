@@ -1,0 +1,108 @@
+<!-- MHonArc v2.4.3 -->
+<!--X-Subject: Re: SSL search attack -->
+<!--X-From-R13: Epbgg Pevpxare <fwoNnhfgva.voz.pbz> -->
+<!--X-Date: Wed, 30 Aug 95 15:03:32 PDT -->
+<!--X-Message-Id: 9508302203.AA16891@ozymandias.austin.ibm.com -->
+<!--X-Content-Type: text/plain -->
+<!--X-Reference: 199508302142.PAA00178@wero -->
+<!--X-Head-End-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Re: SSL search attack</TITLE>
+<LINK REV="made" HREF="mailto:sjb@austin.ibm.com">
+</HEAD>
+<BODY>
+<!--X-Body-Begin-->
+<!--X-User-Header-->
+<!--X-User-Header-End-->
+<!--X-TopPNI-->
+<HR>
+[<A HREF="msg01517.html">Date Prev</A>][<A HREF="msg01562.html">Date Next</A>][<A HREF="msg01517.html">Thread Prev</A>][<A HREF="msg01553.html">Thread Next</A>][<A HREF="index.html#01520">Date Index</A>][<A HREF="threads.html#01520">Thread Index</A>]
+<!--X-TopPNI-End-->
+<!--X-MsgBody-->
+<!--X-Subject-Header-Begin-->
+<H1>Re: SSL search attack</H1>
+<HR>
+<!--X-Subject-Header-End-->
+<!--X-Head-of-Message-->
+<UL>
+<LI><em>To</em>: <A HREF="/cdn-cgi/l/email-protection#385c5756785b4b165a414d165d5c4d"><span class="__cf_email__" data-cfemail="482c2726082b3b662a313d662d2c3d">[email&#160;protected]</span></A></LI>
+<LI><em>Subject</em>: Re: SSL search attack </LI>
+<LI><em>From</em>: Scott Brickner &lt;<A HREF="/cdn-cgi/l/email-protection#44372e2604253137302d2a6a2d26296a272b29"><span class="__cf_email__" data-cfemail="45362f2705243036312c2b6b2c27286b262a28">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Date</em>: Wed, 30 Aug 1995 17:03:14 -0500</LI>
+<LI><em>Cc</em>: <A HREF="/cdn-cgi/l/email-protection#086b7178606d7a787d66637b487c67696c266b6765"><span class="__cf_email__" data-cfemail="86e5fff6eee3f4f6f3e8edf5c6f2e9e7e2a8e5e9eb">[email&#160;protected]</span></A></LI>
+<LI><em>In-Reply-To</em>: (Your message of Wed, 30 Aug 1995 15:42:40 CDT.)            &lt;<A HREF="msg01517.html"><span class="__cf_email__" data-cfemail="eadbd3d3dfdad2d9dad8dbded8c4baababdadadbddd2aa9d8f9885">[email&#160;protected]</span></A>&gt; </LI>
+<LI><em>Sender</em>: <A HREF="/cdn-cgi/l/email-protection#600f170e051245522403191008051210150e0b1320140f01044e030f0d"><span class="__cf_email__" data-cfemail="6e0119000b1c430d171e060b1c1e1b00051d2e1a010f0a400d0103">[email&#160;protected]</span></A></LI>
+</UL>
+<!--X-Head-of-Message-End-->
+<!--X-Head-Body-Sep-Begin-->
+<HR>
+<!--X-Head-Body-Sep-End-->
+<!--X-Body-of-Message-->
+<PRE><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="9ffbf0f1dffcecb1fde6eab1fafbea">[email&#160;protected]</a> writes
+&gt;From: Scott Brickner &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="21524b436140545255484f0f48434c0f424e4c">[email&#160;protected]</a>&gt;
+&gt;&gt;&gt;If the segments are shuffled before they are handed out then this attack
+&gt;&gt;&gt;becomes impossible, since the attacker has no way of knowing when
+&gt;&gt;&gt;segment 0x1bad will be handed out.
+&gt;&gt;
+&gt;&gt;An excellent point.  One I'd missed.  I agree that a random shuffle
+&gt;&gt;of segments is appropriate.
+&gt;
+&gt;Problem is, though, if *each* segment is shuffled, or shuffled in groups
+&gt;of 10 or 25 or 50 or what? brutessl is designed for sequential search
+&gt;through a block of segments. I was pulling down blocks of up to 40 segments 
+&gt;each, for each machine I was running. Of course, with brloop running I
+&gt;won't be in such a bind (I have yet to see that it really works though..)
+&gt;but still it also represents a coding problem as to handing out sequential
+&gt;segments within shuffled blocks.
+
+Well, the only real issue is that the requestor *not* be able to
+reliably predict which segments will be assigned.  The server may adopt
+a strategy of picking a random block of segments for each request.
+This introduces a certain amount of fragmentation into the process, but
+there are strategies to minimize this.  It may be enough to break up
+keyspace into, say, 32 "regions", and fill requests sequentially, but
+from a randomly selected region.
+
+</PRE>
+
+<!--X-Body-of-Message-End-->
+<!--X-MsgBody-End-->
+<!--X-Follow-Ups-->
+<HR>
+<!--X-Follow-Ups-End-->
+<!--X-References-->
+<UL><LI><STRONG>References</STRONG>:
+<UL>
+<LI><STRONG><A NAME="01517" HREF="msg01517.html">Re: SSL search attack</A></STRONG>
+<UL><LI><EM>From:</EM> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ef8b8081af8c9cc18d969ac18a8b9a">[email&#160;protected]</a></LI></UL></LI>
+</UL></LI></UL>
+<!--X-References-End-->
+<!--X-BotPNI-->
+<UL>
+<LI>Prev by Date:
+<STRONG><A HREF="msg01517.html">Re: SSL search attack</A></STRONG>
+</LI>
+<LI>Next by Date:
+<STRONG><A HREF="msg01562.html">PGP on UK TV</A></STRONG>
+</LI>
+<LI>Prev by thread:
+<STRONG><A HREF="msg01517.html">Re: SSL search attack</A></STRONG>
+</LI>
+<LI>Next by thread:
+<STRONG><A HREF="msg01553.html">Re: SSL search attack</A></STRONG>
+</LI>
+<LI>Index(es):
+<UL>
+<LI><A HREF="index.html#01520"><STRONG>Date</STRONG></A></LI>
+<LI><A HREF="threads.html#01520"><STRONG>Thread</STRONG></A></LI>
+</UL>
+</LI>
+</UL>
+
+<!--X-BotPNI-End-->
+<!--X-User-Footer-->
+<!--X-User-Footer-End-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></BODY>
+</HTML>

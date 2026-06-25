@@ -1,0 +1,39 @@
+host	tier	captures	category	who_or_what	reg_domain
+anon.penet.fi	AT-RISK	21	remailer	Johan Helsingius	penet.fi
+flame.alias.net	RICH	1342	nym-server	alias.net	alias.net
+mockingbird.alias.net	RICH	1342	nym-server	alias.net	alias.net
+nym.alias.net	RICH	1342	nym-server	weasel/redneck nymserver	alias.net
+remail.obscura.com	RICH	1291	remailer	Lance Cottrell	obscura.com
+shinobi.alias.net	RICH	1342	nym-server	alias.net	alias.net
+spook.alias.net	RICH	1342	nym-server	alias.net	alias.net
+utopia.hacktic.nl	RICH	1952	remailer+scene	Hacktic / XS4ALL (Rop Gonggrijp)	hacktic.nl
+vishnu.alias.net	RICH	1342	nym-server	alias.net	alias.net
+algebra.com	SATURATED	4000	list-infra	CDR node	algebra.com
+all.net	SATURATED	4000	person	Fred Cohen	all.net
+c2.org	SATURATED	4000	list-infra+remailer	Sameer Parekh / Community ConneXion	c2.org
+commerce.anu.edu.au	SATURATED	4000	person+scholarship	Roger Clarke (ANU)	edu.au
+dxm.ernet.in	SATURATED	4000	person	Arun Mehta (India)	ernet.in
+fight-censorship.dementia.org	SATURATED	4000	list	Declan McCullagh	dementia.org
+ftp.csua.berkeley.edu	SATURATED	4000	ftp-archive	CSUA Berkeley	berkeley.edu
+jim.com	SATURATED	4000	person	James A. Donald	jim.com
+phantom.com	SATURATED	4000	scene	MindVox	phantom.com
+remail.ecafe.org	SATURATED	4000	remailer	unknown	ecafe.org
+remailer.nl.com	SATURATED	4000	remailer	unknown	nl.com
+remail.gondolin.org	SATURATED	4000	remailer	gondolin	gondolin.org
+replay.com	SATURATED	4000	remailer	Alex de Joode	replay.com
+rsa.com	SATURATED	4000	vendor	RSA Data Security	rsa.com
+software.net	SATURATED	4000	vendor	early ecommerce	software.net
+toad.com	SATURATED	4000	list-infra	John Gilmore	toad.com
+wired.com	SATURATED	4000	media	Wired	wired.com
+www.cdt.org	SATURATED	4000	org	Center for Democracy & Technology	cdt.org
+www.eff.org	SATURATED	4000	org	Electronic Frontier Foundation	eff.org
+www.epic.org	SATURATED	4000	org	Electronic Privacy Information Center	epic.org
+www.isoc.org	SATURATED	4000	org	Internet Society	isoc.org
+www.law.miami.edu	SATURATED	4000	person+scholarship	A. Michael Froomkin	miami.edu
+www.ora.com	SATURATED	4000	publisher	O'Reilly	ora.com
+www.tscm.com	SATURATED	4000	org	Granite Island Group (James Atkinson)	tscm.com
+www.well.com	SATURATED	4000	scene	The WELL	well.com
+xanadu.com	SATURATED	4000	adjacent	Ted Nelson / Project Xanadu	xanadu.com
+bwalk.dm.com	SPARSE	185	person	Dr. Dimitri Vulis	dm.com
+echeque.com	SPARSE	74	person	James A. Donald	echeque.com
+snark.imsi.com	SPARSE	525	person+infra	Perry Metzger	imsi.com

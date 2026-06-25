@@ -1,0 +1,11 @@
+# Bulk re-fetchable corpora (regenerate with cypherpunk-archive/scripts/)
+# dumps/   ~229M plain-text list dumps -> scripts/get_dumps.sh
+# content/ ~35M Wayback site snapshots  -> scripts/content_dl.sh
+cypherpunk-archive/dumps/
+cypherpunk-archive/content/
+
+# transient / junk
+*.tar.gz
+*.tmp
+**/_captures.tsv
+**/_manifest.tsv

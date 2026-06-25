@@ -1,0 +1,104 @@
+Sun, 24 Dec 1995 04:29:29 +0800          | Re: CFS and Linux (fwd)
+Sat, 30 Dec 1995 09:59:17 +0800          | Re: Housewarming/birthday party
+Sun, 31 Dec 1995 16:44:18 +0800          | (fwd) Benchmarks - revs 1.3.50 & 51
+Sun, 31 Dec 1995 17:44:15 +0800          | Re: (fwd) Benchmarks - revs 1.3.50 & 51
+Thu, 28 Dec 95 10:11:43 PST              | Premail web server strangeness
+Fri, 5 Jan 1996 07:49:25 +0800           | FreeBSD user
+Sat, 13 Jan 1996 06:03:40 +0800          | Re: Toad Hall
+Sat, 13 Jan 1996 01:35:56 +0800          | Re: Shimomura on BPF
+Sun, 14 Jan 1996 02:49:05 +0800          | Re: Shimomura on BPF, NSA and Crypto
+Fri, 12 Jan 96 04:08:17 PST              | Re: Zimmermann case is dropped.
+Thu, 18 Jan 96 19:40:23 PST              | Re: Attack Simulator
+Sat, 3 Feb 1996 09:55:08 +0800           | Re: Just what the Internet needs right now...
+Sat, 3 Feb 1996 23:41:15 +0800           | (fwd) National Security Agency
+Fri, 9 Feb 1996 00:50:20 +0800           | Re: Report available: "Minimal Key Lengths for Symmetric Ciphers"
+Sat, 10 Feb 1996 18:10:29 +0800          | new zip cracking code
+Sun, 11 Feb 1996 19:14:59 +0800          | Re: China
+Sun, 11 Feb 1996 20:31:44 +0800          | No Subject
+Wed, 21 Feb 96 22:07:59 PST              | Re: Kerberos vulnerability
+Sun, 3 Mar 1996 16:32:17 +0800           | (fwd) Re: The police came knocking
+Sun, 3 Mar 1996 16:32:02 +0800           | (fwd) USA / Australia - Civil Liberty
+Thu, 7 Mar 1996 02:03:28 +0800           | Legal Aspects of Computer Crime (LACC)
+Fri, 15 Mar 1996 18:55:50 +0800          | Anti-scientology rally Melbourne Saturday the 16th of Match
+Fri, 22 Mar 1996 22:15:54 +0800          | BOAF Sat April 6, Melbourne
+Sun, 24 Mar 1996 03:43:53 +0800          | ar380-5.aip.html
+Sun, 24 Mar 1996 10:43:55 +0800          | email profit centre
+Thu, 4 Apr 1996 15:48:48 +0800           | Reminder. Suburbia BOAF Sat 6 April
+Sat, 13 Apr 1996 05:13:13 +0800          | Re: LACC: CDA Court Challenge: Update #6
+Mon, 15 Apr 1996 08:35:32 +0800          | Re: key bit lengths
+Sun, 5 May 1996 21:40:09 +0800           | Re: A MODEST PROPOSAL (fwd)
+Sun, 12 May 1996 16:59:29 +0800          | Re: Again: [hrdware] anti-Tempest video settings
+Mon, 13 May 1996 04:58:00 +0800          | Re: Again: [hrdware] anti-Tempest video settings
+Sat, 18 May 1996 15:22:48 +0800          | Re: SEVERE undercapacity, we need more remailer servers FAST
+Wed, 22 May 1996 05:38:59 +0800          | Re: CAPITALISTS' SUCK
+Tue, 28 May 1996 22:19:04 +0800          | France's proposed telecoms law
+Wed, 29 May 1996 12:44:54 +0800          | Re: Tempest Info
+Wed, 5 Jun 1996 16:43:09 +0800           | Re: Why PGP isn't so ubiquitous (was NRC Session Hiss)
+Sun, 23 Jun 1996 16:49:49 +0800          | Re: Generation of private key from pass
+Tue, 9 Jul 1996 17:27:02 +0800           | ACLU: NJ Alert! Personal Data Chip in DL! (fwd)
+Wed, 24 Jul 1996 20:57:56 +0800          | Re: Brute Force DES
+Fri, 26 Jul 1996 20:40:12 +0800          | Re: PREDICTIONS, MUST BE BREAK TIME...
+Sun, 28 Jul 1996 21:10:49 +0800          | Re: Twenty Beautiful Women
+Tue, 30 Jul 1996 23:22:30 +0800          | DESZIP
+Thu, 1 Aug 1996 04:44:16 +0800           | Re: DESZIP
+Wed, 7 Aug 1996 19:25:10 +0800           | Re: Fixes to loop.c et al. for DES,IDEA,stego now done
+Thu, 8 Aug 1996 09:28:28 +0800           | Re: STEGO GUNS
+Fri, 9 Aug 1996 13:51:15 +0800           | Re: ****CyberWatch Security With Face Recognition 08/07/96
+Sun, 11 Aug 1996 08:06:58 +0800          | GOP Security (fwd)
+Mon, 12 Aug 1996 15:55:51 +0800          | Re: Read; NOW
+Tue, 13 Aug 1996 14:04:42 +0800          | Re: Yet another blame-the-Internet-for-child-porn
+Tue, 20 Aug 1996 15:49:19 +0800          | CIA Contra Crack and LA Gangs (fwd)
+Wed, 21 Aug 1996 12:08:11 +0800          | Re: CIA Contra Crack and LA Gangs (fwd)
+Mon, 2 Sep 1996 00:47:56 +0800           | Re: hackerlist
+Mon, 2 Sep 1996 21:23:51 +0800           | Re: Los Angeles Times article on Helsingius and anon.penet.fi
+Wed, 4 Sep 1996 02:13:22 +0800           | Re: What is the EFF doing exactly?
+Sun, 8 Sep 1996 18:02:35 +0800           | Re: LACC: Re: What is the EFF doing exactly?
+Wed, 11 Sep 1996 20:26:04 +0800          | Re: LACC: Bernie S. attacked in prison
+Thu, 12 Sep 1996 12:56:50 +0800          | Re: talker
+Wed, 18 Sep 1996 02:53:08 +0800          | Re: Risk v. Charity (was: RE: Workers Paradise. /Political rant
+Fri, 20 Sep 1996 01:25:51 +0800          | Re: Morality, Responsibility, Technology.
+Sun, 22 Sep 1996 16:53:11 +0800          | Re: LACC: Re: Australia now has information police
+Sun, 22 Sep 1996 16:35:06 +0800          | Re: Bernstein hearing: The Press Release
+Sat, 5 Oct 1996 16:02:09 +0800           | anagrams
+Sat, 5 Oct 1996 18:10:29 +0800           | Re: encrypting pppd?
+Wed, 9 Oct 1996 14:57:08 +0800           | Re: Government Denial of Service Attacks
+Wed, 16 Oct 1996 06:40:17 -0700 (PDT)    | Re: LACC: Japan imposing crypto export restrictions!
+Thu, 24 Oct 1996 11:58:50 -0700 (PDT)    | Re: New On WWW.Infowar.Com  Vol I  #3
+Thu, 5 Dec 1996 08:48:14 -0800 (PST)     | No Subject
+Sat, 14 Dec 1996 01:31:10 -0800 (PST)    | Re: Race and IQ
+Sat, 14 Dec 1996 12:56:13 -0800 (PST)    | Re: Secure Erase for PCs?
+Sat, 14 Dec 1996 13:09:23 -0800 (PST)    | Re: Personal Reputation, was Re: Java DES breaker?
+Sat, 21 Dec 1996 17:41:18 -0800 (PST)    | Re: The Ebonic Plague
+Wed, 22 Jan 1997 22:40:54 -0800 (PST)    | Re: Commerical applications (was: Development and validation (fwd)
+Sat, 25 Jan 1997 02:10:58 -0800 (PST)    | language drift
+Thu, 9 Jan 1997 19:07:23 -0800 (PST)     | Re: IMDMP: SOURCE CODE RELEASE ANNOUNCEMENT
+Sun, 12 Jan 1997 01:11:32 -0800 (PST)    | Re: IMDMP 8192 PKCS and IMDMP Summary
+Tue, 14 Jan 1997 15:57:02 -0800 (PST)    | Re: New US regs ban downloadable data-security software
+Tue, 21 Jan 1997 01:17:18 -0800 (PST)    | Re: Take it to sci.math
+Tue, 21 Jan 1997 07:10:31 -0800 (PST)    | Re: Take it to sci.math
+Wed, 22 Jan 1997 01:09:10 -0800 (PST)    | Re: Commerical applications (was: Development and validation (fwd)
+Wed, 22 Jan 1997 22:21:10 -0800 (PST)    | Re: Commerical applications (was: Development and validation (fwd)
+Fri, 24 Jan 1997 22:01:40 -0800 (PST)    | language drift
+Wed, 4 Jun 1997 01:15:40 +0800           | Cryptographic Mythology (fwd)
+Wed, 4 Jun 1997 10:37:43 +0800           | Cryptographic Mythology (fwd)
+Wed, 25 Jun 1997 10:27:56 +0800          | Underground extract: System X
+Tue, 3 Jun 1997 09:04:16 -0700 (PDT)     | Cryptographic Mythology
+Fri, 11 Jul 1997 12:21:23 -0700 (PDT)    | Re: Underground extract: System X
+Fri, 17 Oct 1997 20:56:52 +0800          | Marutukku - cryptographic filing system
+Mon, 27 Oct 1997 09:19:33 +0800          | cryptographic anecdotes
+Fri, 7 Nov 1997 08:39:06 +0800           | new lanl patent?
+Sat, 15 Nov 1997 21:11:34 +0800          | Re: Gieger dies in poverty...not!
+Sat, 6 Dec 1997 14:00:46 +0800           | Rubber-hose proof (cryptographically deniable) file-systems.
+Sun, 28 Dec 1997 16:25:10 +0800          | Re: cypherpunks missing from Usenet
+Thu, 1 Jan 1998 19:08:37 +0800           | Jim Bell... lives... on... in... Hollywood!
+Thu, 15 Jan 1998 08:07:24 +0800          | Re: Crypto Kong penetration.
+Thu, 19 Feb 1998 02:27:01 +0800          | Re: Is spam really a problem?
+Tue, 24 Feb 1998 12:20:41 -0800 (PST)    | Re: Fight ECHELON while the topic is hot!
+Fri, 27 Mar 1998 22:59:10 -0800 (PST)    | Deniable Cryptography [was winnowing, chaffing etc]
+Sat, 28 Mar 1998 08:42:53 -0800 (PST)    | NRA support for crypto [was Rivest's Wheat & Chaff - A crypto alternative]
+Sat, 20 Jun 1998 11:40:35 -0700 (PDT)    | AUcrypto mailinglist
+Mon, 22 Jun 1998 06:42:55 -0700 (PDT)    | Eric Young: Zimmerman redux?
+Tue, 25 Aug 1998 10:56:06 -0700 (PDT)    | Is hate code speech?
+Thu, 10 Sep 1998 05:10:42 +0800          | cypherpunks archive
+Tue, 22 Sep 1998 15:53:17 +0800          | Re[2]: ArcotSign (was Re: Does security depend on hardware?)
+Tue, 22 Sep 1998 12:38:31 +0800          | Re: ArcotSign (was Re: Does security depend on hardware?)

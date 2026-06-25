@@ -1,0 +1,104 @@
+<!-- MHonArc v2.4.3 -->
+<!--X-Subject: Re: SSL Challenge: Are we in trouble? -->
+<!--X-From-R13: Wna Ubyqoret <vntbyqorNpnyhz.pfpyho.hjngreybb.pn> -->
+<!--X-Date: Fri, 25 Aug 95 14:39:28 PDT -->
+<!--X-Message-Id: 199508252137.RAA18903@calum.csclub.uwaterloo.ca -->
+<!--X-Content-Type: text/plain -->
+<!--X-Reference: "swan.cl.cam.:068530:950825160033"@cl.cam.ac.uk -->
+<!--X-Head-End-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML//EN">
+<HTML>
+<HEAD>
+<TITLE>Re: SSL Challenge: Are we in trouble?</TITLE>
+<LINK REV="made" HREF="mailto:iagoldbe@calum.csclub.uwaterloo.ca">
+</HEAD>
+<BODY>
+<!--X-Body-Begin-->
+<!--X-User-Header-->
+<!--X-User-Header-End-->
+<!--X-TopPNI-->
+<HR>
+[<A HREF="msg01299.html">Date Prev</A>][<A HREF="msg01300.html">Date Next</A>][<A HREF="msg01276.html">Thread Prev</A>][<A HREF="msg01273.html">Thread Next</A>][<A HREF="index.html#01280">Date Index</A>][<A HREF="threads.html#01280">Thread Index</A>]
+<!--X-TopPNI-End-->
+<!--X-MsgBody-->
+<!--X-Subject-Header-Begin-->
+<H1>Re: SSL Challenge: Are we in trouble?</H1>
+<HR>
+<!--X-Subject-Header-End-->
+<!--X-Head-of-Message-->
+<UL>
+<LI><em>To</em>: <A HREF="/cdn-cgi/l/email-protection#b9e9d0dccddc97fbcbd6d6d2caf9dad597dad8d497d8da97ccd2"><span class="__cf_email__" data-cfemail="3f6f565a4b5a117d4d5050544c7f5c53115c5e52115e5c114a54">[email&#160;protected]</span></A> (Piete Brooks)</LI>
+<LI><em>Subject</em>: Re: SSL Challenge: Are we in trouble?</LI>
+<LI><em>From</em>: Ian Goldberg &lt;<A HREF="/cdn-cgi/l/email-protection#2f464e4840434b4d4a6f4c4e435a42014c5c4c435a4d015a584e5b4a5d434040014c4e"><span class="__cf_email__" data-cfemail="3851595f57545c5a5d785b59544d55165b4b5b544d5a164d4f594c5d4a545757165b59">[email&#160;protected]</span></A>&gt;</LI>
+<LI><em>Date</em>: Fri, 25 Aug 1995 17:37:45 -0400 (EDT)</LI>
+<LI><em>Cc</em>: <A HREF="/cdn-cgi/l/email-protection#ea878687aa9981939898c48399"><span class="__cf_email__" data-cfemail="94f9f8f9d4e7ffede6e6bafde7">[email&#160;protected]</span></A>, <A HREF="/cdn-cgi/l/email-protection#31454354587141435e525442421f525e5c"><span class="__cf_email__" data-cfemail="d8acaabdb198a8aab7bbbdababf6bbb7b5">[email&#160;protected]</span></A>, <A HREF="/cdn-cgi/l/email-protection#c797aea2b3a2e985b5a8a8acb487a4abe9a4a6aae9a6a4e9b2ac"><span class="__cf_email__" data-cfemail="f0a099958495deb2829f9f9b83b0939cde93919dde9193de859b">[email&#160;protected]</span></A>,       <A HREF="/cdn-cgi/l/email-protection#7013090018150200051e1b0330041f11145e131f1d"><span class="__cf_email__" data-cfemail="e88b9198808d9a989d86839ba89c87898cc68b8785">[email&#160;protected]</span></A></LI>
+<LI><em>In-Reply-To</em>: &lt;"swan.cl.cam.:068530:950825160033"@cl.cam.ac.uk&gt; from "Piete Brooks" at Aug 25, 95 05:00:25 pm</LI>
+<LI><em>Sender</em>: <A HREF="/cdn-cgi/l/email-protection#1a756d747f683f285e79636a727f686a6f7471695a6e757b7e34797577"><span class="__cf_email__" data-cfemail="85eaf2ebe0f7a8e6fcf5ede0f7f5f0ebeef6c5f1eae4e1abe6eae8">[email&#160;protected]</span></A></LI>
+</UL>
+<!--X-Head-of-Message-End-->
+<!--X-Head-Body-Sep-Begin-->
+<HR>
+<!--X-Head-Body-Sep-End-->
+<!--X-Body-of-Message-->
+<PRE>&gt; [[ PERL gurus out there: how can I avoid the "sh -c" process in
+&gt; 	$out = `cmd -a 'arg 1'`;
+&gt; ]]
+&gt; 
+
+open(CMD, "-|") || exec 'cmd', '-a', 'arg 1';
+$out = &lt;CMD&gt;;  ## Gets one line
+close(CMD);
+
+Use
+
+$out = join('',&lt;CMD&gt;);
+
+instead of the second line above to get the whole output at once.
+
+---------.. ._ _.------------
+
+Ian Goldberg  University of Waterloo Computer Science Club
+<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a0c9c1c7cfccc4c2c5d2c7e0c3d3c3ccd5c28ed5d7c1d4c5d2cccfcf8ec3c1">[email&#160;protected]</a>
+
+unsigned bar(unsigned a){return a?bar(a&lt;&lt;1)&lt;&lt;1|a&gt;a&lt;&lt;1&gt;&gt;1:1&gt;&gt;1;}
+</PRE>
+
+<!--X-Body-of-Message-End-->
+<!--X-MsgBody-End-->
+<!--X-Follow-Ups-->
+<HR>
+<!--X-Follow-Ups-End-->
+<!--X-References-->
+<UL><LI><STRONG>References</STRONG>:
+<UL>
+<LI><STRONG><A NAME="01276" HREF="msg01276.html">Re: SSL Challenge: Are we in trouble?</A></STRONG>
+<UL><LI><EM>From:</EM> Piete Brooks &lt;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="cf9fa6aabbaae18dbda0a0a4bc8faca3e1acaea2e1aeace1baa4">[email&#160;protected]</a>&gt;</LI></UL></LI>
+</UL></LI></UL>
+<!--X-References-End-->
+<!--X-BotPNI-->
+<UL>
+<LI>Prev by Date:
+<STRONG><A HREF="msg01299.html">Re: ssl challenge</A></STRONG>
+</LI>
+<LI>Next by Date:
+<STRONG><A HREF="msg01300.html">Re: Cypherpunk Brute Squad [Re: SSL Challenge: Server problems]</A></STRONG>
+</LI>
+<LI>Prev by thread:
+<STRONG><A HREF="msg01276.html">Re: SSL Challenge: Are we in trouble?</A></STRONG>
+</LI>
+<LI>Next by thread:
+<STRONG><A HREF="msg01273.html">Re: SSL Challenge: Are we in trouble?</A></STRONG>
+</LI>
+<LI>Index(es):
+<UL>
+<LI><A HREF="index.html#01280"><STRONG>Date</STRONG></A></LI>
+<LI><A HREF="threads.html#01280"><STRONG>Thread</STRONG></A></LI>
+</UL>
+</LI>
+</UL>
+
+<!--X-BotPNI-End-->
+<!--X-User-Footer-->
+<!--X-User-Footer-End-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></BODY>
+</HTML>
