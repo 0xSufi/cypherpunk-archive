@@ -61,7 +61,7 @@ authors = {a: t for a, t in authors.items() if a == TARGET or not ROLE.search(a)
 cand = {a: t for a, t in authors.items() if len(t) >= MIN_WORDS or a == TARGET}
 # Override the target with Satoshi's FULL corpus (emails + forum posts) if present.
 import os
-FULL = "satoshi/satoshi_full_corpus.txt"
+FULL = sys.argv[1] if len(sys.argv) > 1 else "satoshi/satoshi_full_corpus.txt"
 if os.path.exists(FULL):
     txt = open(FULL, encoding="latin-1").read()
     txt = "\n".join(l for l in txt.splitlines() if not l.lstrip().startswith((">", "|")))  # drop quotes
