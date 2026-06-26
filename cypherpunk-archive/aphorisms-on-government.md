@@ -1,7 +1,13 @@
-# Aphorisms on Government & Control — from the Cypherpunks list, 1992–1998
+# Aphorisms on Government & Control — from the Cypherpunks list, 1992–2000
 
 Cool sentences about government, power, surveillance and liberty, mined from the
-complete cypherpunks mailing-list archive (`dumps/cyp-1992.txt … cyp-1998.txt`).
+cypherpunks mailing-list archive (`dumps/cyp-1992.txt … cyp-2000.txt`). The
+1992–1998 run is the cryptome mirror; **1999–2000 was spliced back in** from the
+venona MHonArc archive via the Wayback Machine + the Famicoman GitHub mirror
+(`scripts/get_venona_9900.sh`). **2001 is unrecoverable** — by then the toad.com
+list had closed (1997), traffic had scattered across CDR nodes and dwindled, and
+no surviving archive covers it; the thread resumes on the metzdowd Cryptography
+list (`bitcoin-genesis/`, 2001→).
 Each line is attributed to **the person who posted it** and **the date it hit the
 list**. Extracted reproducibly with `scripts/extract_aphorisms.sh` (reflows the
 hard-wrapped email bodies into whole sentences, then attributes by the message's
@@ -217,6 +223,22 @@ hard-wrapped email bodies into whole sentences, then attributes by the message's
 > **Governments are our adversaries with respect to encryption and privacy.**
 > — Information Security (`guy@panix.com`), 7 Sep 1998
 
+### 1999–2000 — the tail (recovered from venona; the list is dying down)
+By now traffic is thin and spam-heavy, but a few sparks remain:
+
+> **Fear the government that fears your scissors and Scotch Tape.**
+> — Eric Cordian (`emc@wire.insync.net`), 30 Jan 1999 *(on a censorship-by-redaction case; "sissors" in the original)*
+
+> **One of the myths in America is that freedoms are protected by pieces of paper.**
+> — Eric Cordian (`emc@wire.insync.net`), 20 Apr 1999
+
+> **Is a man no longer a liar because a government proclaims him to be honest?**
+> — Jim Choate (`ravage@ssz.com`), 4 Jan 2000
+
+> **The point of all this is that the state has obviously no expertise whatsoever
+> in handling these issues.**
+> — (posted via BPM Mixmaster Remailer `remailer@bpm.ai`), 5 Jan 2000
+
 ---
 
 ## Borrowed lines they kept in their signatures
@@ -265,9 +287,14 @@ author, with where they surface in the archive.
 > states.**
 > — posted by Carol Moore, 18 Aug 1998.
 
+> **Centralisation is too good a bait for the greed of the rulers; even those who
+> once preached decentralisation always abandon their doctrine on coming to power.**
+> — a 19th-century anarchist line; posted by Matthew Gaylor, 4 Jan 2000.
+
 ---
 
 *Method: `scripts/extract_aphorisms.sh` → `aphorisms_raw.tsv` (≈49k candidate
-sentences), ranked by recurrence and aphoristic structure, then hand-curated and
-each survivor re-confirmed verbatim against the dumps with
-`scripts/aphorism_lookup.sh '<regex>'`.*
+sentences across 1992–2000), ranked by recurrence and aphoristic structure, then
+hand-curated and each survivor re-confirmed verbatim against the dumps with
+`scripts/aphorism_lookup.sh '<regex>'`. The 1999–2000 dumps are rebuilt by
+`scripts/get_venona_9900.sh` (Wayback + GitHub mirror) → `scripts/venona_to_text.py`.*

@@ -8,8 +8,8 @@ cd /data4/ex-cc/toy-AI-idea/cypherpunk-archive
 OUT="${1:-/tmp/claude-1000/-data4-ex-cc-toy-AI-idea/5c051d32-b1e4-4265-9e82-b6c5df9fb9ce/scratchpad/aphorisms_raw.tsv}"
 : > "$OUT"
 
-for f in dumps/cyp-199*.txt; do
-  yr=$(echo "$f" | grep -oE '199[0-9]')
+for f in dumps/cyp-[0-9][0-9][0-9][0-9].txt; do
+  yr=$(echo "$f" | grep -oE '(19|20)[0-9][0-9]')
   sed 's/\r$//' "$f" | gawk -v YR="$yr" -v OUT="$OUT" '
     function flush(   b,parts,n,i,s,sl) {
       if (buf=="") { return }

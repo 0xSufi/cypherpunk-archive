@@ -5,8 +5,8 @@
 # usage: aphorism_lookup.sh 'regex' [maxperyear]
 cd /data4/ex-cc/toy-AI-idea/cypherpunk-archive
 PAT="$1"
-for f in dumps/cyp-199*.txt; do
-  yr=$(echo "$f" | grep -oE '199[0-9]')
+for f in dumps/cyp-[0-9][0-9][0-9][0-9].txt; do
+  yr=$(echo "$f" | grep -oE '(19|20)[0-9][0-9]')
   sed 's/\r$//' "$f" | gawk -v YR="$yr" -v PAT="$PAT" '
     function flush(   b,parts,n,i,s) {
       if (buf=="") return

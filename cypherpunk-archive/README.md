@@ -9,7 +9,7 @@ and the Wayback Machine.
 
 | path | what | in git? |
 |---|---|---|
-| `dumps/` | complete cypherpunks list as plain text, `cyp-1992.txt … cyp-1998.txt` | no (re-fetch: `scripts/get_dumps.sh`) |
+| `dumps/` | cypherpunks list as plain text, `cyp-1992.txt … cyp-2000.txt` (1992–98 cryptome mirror; 1999–2000 spliced from venona) | no (re-fetch: `scripts/get_dumps.sh` + `scripts/get_venona_9900.sh`) |
 | `content/` | real Wayback snapshots of gem sites (penet.fi, obscura.com, alias.net…) | no (re-fetch: `scripts/content_dl.sh`) |
 | `messages/YYYY/MM/` | 1,193 list messages pulled from Wayback (HTML) | yes |
 | `threads/` | extracted primary-source threads (Hal Finney digital-cash 1993; all Julian Assange posts) | yes |
